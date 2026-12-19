@@ -1,0 +1,15 @@
+{
+  "name": "himpun",
+  "private": true,
+  "description": "Check tooling for the himpun wiki. The site itself is plain HTML.",
+  "scripts": {
+    "titles": "python3 tools/check_titles.py",
+    "size": "python3 tools/check_size.py",
+    "links": "python3 tools/check_links.py",
+    "types": "pyright",
+    "test": "coverage run --source=tools -m pytest -q && coverage report --fail-under=100",
+    "check:page": "node tools/run_group.js page",
+    "check:python": "node tools/run_group.js python",
+    "check": "node tools/run_group.js all"
+  }
+}

@@ -1,0 +1,50 @@
+name: Code checks
+
+# One job per group in tools/check_groups.json, so the local command and CI read the same list.
+# tests/** is among the paths on purpose: a commit that only touches the tests is exactly the
+# commit that can break the python group.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tools/**"
+      - "tests/**"
+      - "package.json"
+      - "requirements-dev.txt"
+      - "pyrightconfig.json"
+      - "*.md"
+      - ".github/**"
+      - "*.html"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Install Python dev tools
+        run: pip install -r requirements-dev.txt
+      - name: Types and tests under the coverage gate
+        run: npm run check:python
+
+  page:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Titles, size budget, links
+        run: npm run check:page

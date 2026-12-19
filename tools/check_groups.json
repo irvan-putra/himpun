@@ -1,0 +1,6 @@
+{
+  "groups": {
+    "python": ["types", "test"],
+    "page": ["titles", "size", "links"]
+  }
+}

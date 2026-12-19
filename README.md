@@ -19,3 +19,12 @@ The Fiction category holds the Splinterwake serial (8 chapters, 3 character
 pages, 3 faction pages, world rules, series guide) - all invented.
 Every article passed a second AI review-and-expand pass for 50 of the 181
 wave-2 articles so far; the rest are first-pass drafts.
+
+## Checks
+
+`npm run check` runs every check, in the order `tools/check_groups.json` lists them:
+
+- **python** - `types`, `test`: `tools/*.py` and `tests/` under pyright, then the tests under coverage, which fails below 100%.
+- **page** - `titles`, `size`, `links`: every page has a title; each page is measured raw and gzip against its own budget in `tools/size_budget.json`; every local link and fragment resolves, with external links counted and left alone.
+
+Python tools come from `requirements-dev.txt`. CI runs the two groups as two jobs in **Code checks**.
