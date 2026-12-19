@@ -1,0 +1,5034 @@
+{
+  "headroom_pct": 15,
+  "pages": {
+    "3d-printing.html": {
+      "files": {
+        "3d-printing.html": {
+          "gzip": 7227,
+          "raw": 17701
+        }
+      },
+      "total": {
+        "gzip": 8312,
+        "raw": 20357
+      }
+    },
+    "5g-networks.html": {
+      "files": {
+        "5g-networks.html": {
+          "gzip": 7311,
+          "raw": 17833
+        }
+      },
+      "total": {
+        "gzip": 8408,
+        "raw": 20508
+      }
+    },
+    "aceh-tsunami-2004.html": {
+      "files": {
+        "aceh-tsunami-2004.html": {
+          "gzip": 8196,
+          "raw": 20476
+        }
+      },
+      "total": {
+        "gzip": 9426,
+        "raw": 23548
+      }
+    },
+    "acoustics.html": {
+      "files": {
+        "acoustics.html": {
+          "gzip": 7370,
+          "raw": 17444
+        }
+      },
+      "total": {
+        "gzip": 8476,
+        "raw": 20061
+      }
+    },
+    "age-of-exploration.html": {
+      "files": {
+        "age-of-exploration.html": {
+          "gzip": 8238,
+          "raw": 20341
+        }
+      },
+      "total": {
+        "gzip": 9474,
+        "raw": 23393
+      }
+    },
+    "aging.html": {
+      "files": {
+        "aging.html": {
+          "gzip": 7534,
+          "raw": 18177
+        }
+      },
+      "total": {
+        "gzip": 8665,
+        "raw": 20904
+      }
+    },
+    "agriculture-from-scratch.html": {
+      "files": {
+        "agriculture-from-scratch.html": {
+          "gzip": 7904,
+          "raw": 18731
+        }
+      },
+      "total": {
+        "gzip": 9090,
+        "raw": 21541
+      }
+    },
+    "algebra.html": {
+      "files": {
+        "algebra.html": {
+          "gzip": 7284,
+          "raw": 18072
+        }
+      },
+      "total": {
+        "gzip": 8377,
+        "raw": 20783
+      }
+    },
+    "algorithms.html": {
+      "files": {
+        "algorithms.html": {
+          "gzip": 6876,
+          "raw": 16322
+        }
+      },
+      "total": {
+        "gzip": 7908,
+        "raw": 18771
+      }
+    },
+    "amazon.html": {
+      "files": {
+        "amazon.html": {
+          "gzip": 5724,
+          "raw": 12964
+        }
+      },
+      "total": {
+        "gzip": 6583,
+        "raw": 14909
+      }
+    },
+    "ancient-egypt.html": {
+      "files": {
+        "ancient-egypt.html": {
+          "gzip": 7431,
+          "raw": 17533
+        }
+      },
+      "total": {
+        "gzip": 8546,
+        "raw": 20163
+      }
+    },
+    "angklung.html": {
+      "files": {
+        "angklung.html": {
+          "gzip": 7562,
+          "raw": 18847
+        }
+      },
+      "total": {
+        "gzip": 8697,
+        "raw": 21675
+      }
+    },
+    "animation.html": {
+      "files": {
+        "animation.html": {
+          "gzip": 7023,
+          "raw": 16424
+        }
+      },
+      "total": {
+        "gzip": 8077,
+        "raw": 18888
+      }
+    },
+    "antibiotics.html": {
+      "files": {
+        "antibiotics.html": {
+          "gzip": 6939,
+          "raw": 16920
+        }
+      },
+      "total": {
+        "gzip": 7980,
+        "raw": 19458
+      }
+    },
+    "apollo-program.html": {
+      "files": {
+        "apollo-program.html": {
+          "gzip": 7594,
+          "raw": 18738
+        }
+      },
+      "total": {
+        "gzip": 8734,
+        "raw": 21549
+      }
+    },
+    "architecture.html": {
+      "files": {
+        "architecture.html": {
+          "gzip": 7518,
+          "raw": 17431
+        }
+      },
+      "total": {
+        "gzip": 8646,
+        "raw": 20046
+      }
+    },
+    "arduino.html": {
+      "files": {
+        "arduino.html": {
+          "gzip": 8214,
+          "raw": 20169
+        }
+      },
+      "total": {
+        "gzip": 9447,
+        "raw": 23195
+      }
+    },
+    "artificial-intelligence.html": {
+      "files": {
+        "artificial-intelligence.html": {
+          "gzip": 7509,
+          "raw": 17420
+        }
+      },
+      "total": {
+        "gzip": 8636,
+        "raw": 20033
+      }
+    },
+    "asean.html": {
+      "files": {
+        "asean.html": {
+          "gzip": 7155,
+          "raw": 17658
+        }
+      },
+      "total": {
+        "gzip": 8229,
+        "raw": 20307
+      }
+    },
+    "asmat.html": {
+      "files": {
+        "asmat.html": {
+          "gzip": 3642,
+          "raw": 8064
+        }
+      },
+      "total": {
+        "gzip": 4189,
+        "raw": 9274
+      }
+    },
+    "atoms.html": {
+      "files": {
+        "atoms.html": {
+          "gzip": 7507,
+          "raw": 18521
+        }
+      },
+      "total": {
+        "gzip": 8634,
+        "raw": 21300
+      }
+    },
+    "austronesian-migration.html": {
+      "files": {
+        "austronesian-migration.html": {
+          "gzip": 7165,
+          "raw": 18667
+        }
+      },
+      "total": {
+        "gzip": 8240,
+        "raw": 21468
+      }
+    },
+    "aztec-empire.html": {
+      "files": {
+        "aztec-empire.html": {
+          "gzip": 7156,
+          "raw": 17130
+        }
+      },
+      "total": {
+        "gzip": 8230,
+        "raw": 19700
+      }
+    },
+    "badminton.html": {
+      "files": {
+        "badminton.html": {
+          "gzip": 6786,
+          "raw": 16018
+        }
+      },
+      "total": {
+        "gzip": 7804,
+        "raw": 18421
+      }
+    },
+    "bahasa-indonesia-history.html": {
+      "files": {
+        "bahasa-indonesia-history.html": {
+          "gzip": 7088,
+          "raw": 17454
+        }
+      },
+      "total": {
+        "gzip": 8152,
+        "raw": 20073
+      }
+    },
+    "bali-subak.html": {
+      "files": {
+        "bali-subak.html": {
+          "gzip": 7152,
+          "raw": 17701
+        }
+      },
+      "total": {
+        "gzip": 8225,
+        "raw": 20357
+      }
+    },
+    "bali.html": {
+      "files": {
+        "bali.html": {
+          "gzip": 7437,
+          "raw": 17692
+        }
+      },
+      "total": {
+        "gzip": 8553,
+        "raw": 20346
+      }
+    },
+    "bamboo.html": {
+      "files": {
+        "bamboo.html": {
+          "gzip": 6145,
+          "raw": 14610
+        }
+      },
+      "total": {
+        "gzip": 7067,
+        "raw": 16802
+      }
+    },
+    "banda-islands.html": {
+      "files": {
+        "banda-islands.html": {
+          "gzip": 7470,
+          "raw": 18731
+        }
+      },
+      "total": {
+        "gzip": 8591,
+        "raw": 21541
+      }
+    },
+    "bandung.html": {
+      "files": {
+        "bandung.html": {
+          "gzip": 6570,
+          "raw": 15137
+        }
+      },
+      "total": {
+        "gzip": 7556,
+        "raw": 17408
+      }
+    },
+    "basic-metallurgy.html": {
+      "files": {
+        "basic-metallurgy.html": {
+          "gzip": 7139,
+          "raw": 17848
+        }
+      },
+      "total": {
+        "gzip": 8210,
+        "raw": 20526
+      }
+    },
+    "basketball.html": {
+      "files": {
+        "basketball.html": {
+          "gzip": 6534,
+          "raw": 15462
+        }
+      },
+      "total": {
+        "gzip": 7515,
+        "raw": 17782
+      }
+    },
+    "batak-culture.html": {
+      "files": {
+        "batak-culture.html": {
+          "gzip": 7571,
+          "raw": 18485
+        }
+      },
+      "total": {
+        "gzip": 8707,
+        "raw": 21258
+      }
+    },
+    "batik.html": {
+      "files": {
+        "batik.html": {
+          "gzip": 7342,
+          "raw": 17834
+        }
+      },
+      "total": {
+        "gzip": 8444,
+        "raw": 20510
+      }
+    },
+    "batteries.html": {
+      "files": {
+        "batteries.html": {
+          "gzip": 7154,
+          "raw": 17295
+        }
+      },
+      "total": {
+        "gzip": 8228,
+        "raw": 19890
+      }
+    },
+    "bayesian-inference.html": {
+      "files": {
+        "bayesian-inference.html": {
+          "gzip": 7050,
+          "raw": 17827
+        }
+      },
+      "total": {
+        "gzip": 8108,
+        "raw": 20502
+      }
+    },
+    "bees.html": {
+      "files": {
+        "bees.html": {
+          "gzip": 7594,
+          "raw": 18709
+        }
+      },
+      "total": {
+        "gzip": 8734,
+        "raw": 21516
+      }
+    },
+    "biochemistry.html": {
+      "files": {
+        "biochemistry.html": {
+          "gzip": 7262,
+          "raw": 17899
+        }
+      },
+      "total": {
+        "gzip": 8352,
+        "raw": 20584
+      }
+    },
+    "biodiversity-hotspots.html": {
+      "files": {
+        "biodiversity-hotspots.html": {
+          "gzip": 6756,
+          "raw": 16737
+        }
+      },
+      "total": {
+        "gzip": 7770,
+        "raw": 19248
+      }
+    },
+    "bioluminescence.html": {
+      "files": {
+        "bioluminescence.html": {
+          "gzip": 6918,
+          "raw": 17140
+        }
+      },
+      "total": {
+        "gzip": 7956,
+        "raw": 19711
+      }
+    },
+    "birds.html": {
+      "files": {
+        "birds.html": {
+          "gzip": 7426,
+          "raw": 17412
+        }
+      },
+      "total": {
+        "gzip": 8540,
+        "raw": 20024
+      }
+    },
+    "bitcoin.html": {
+      "files": {
+        "bitcoin.html": {
+          "gzip": 6351,
+          "raw": 14675
+        }
+      },
+      "total": {
+        "gzip": 7304,
+        "raw": 16877
+      }
+    },
+    "black-holes.html": {
+      "files": {
+        "black-holes.html": {
+          "gzip": 7588,
+          "raw": 18952
+        }
+      },
+      "total": {
+        "gzip": 8727,
+        "raw": 21795
+      }
+    },
+    "blockchain.html": {
+      "files": {
+        "blockchain.html": {
+          "gzip": 8128,
+          "raw": 20269
+        }
+      },
+      "total": {
+        "gzip": 9348,
+        "raw": 23310
+      }
+    },
+    "blues.html": {
+      "files": {
+        "blues.html": {
+          "gzip": 7550,
+          "raw": 18733
+        }
+      },
+      "total": {
+        "gzip": 8683,
+        "raw": 21543
+      }
+    },
+    "bluetooth.html": {
+      "files": {
+        "bluetooth.html": {
+          "gzip": 6879,
+          "raw": 16643
+        }
+      },
+      "total": {
+        "gzip": 7911,
+        "raw": 19140
+      }
+    },
+    "borneo.html": {
+      "files": {
+        "borneo.html": {
+          "gzip": 7008,
+          "raw": 16600
+        }
+      },
+      "total": {
+        "gzip": 8060,
+        "raw": 19090
+      }
+    },
+    "borobudur.html": {
+      "files": {
+        "borobudur.html": {
+          "gzip": 7706,
+          "raw": 18654
+        }
+      },
+      "total": {
+        "gzip": 8862,
+        "raw": 21453
+      }
+    },
+    "brain.html": {
+      "files": {
+        "brain.html": {
+          "gzip": 7523,
+          "raw": 17847
+        }
+      },
+      "total": {
+        "gzip": 8652,
+        "raw": 20525
+      }
+    },
+    "bread-baking.html": {
+      "files": {
+        "bread-baking.html": {
+          "gzip": 7588,
+          "raw": 18351
+        }
+      },
+      "total": {
+        "gzip": 8727,
+        "raw": 21104
+      }
+    },
+    "bread.html": {
+      "files": {
+        "bread.html": {
+          "gzip": 7013,
+          "raw": 16575
+        }
+      },
+      "total": {
+        "gzip": 8065,
+        "raw": 19062
+      }
+    },
+    "bridges.html": {
+      "files": {
+        "bridges.html": {
+          "gzip": 7822,
+          "raw": 19626
+        }
+      },
+      "total": {
+        "gzip": 8996,
+        "raw": 22570
+      }
+    },
+    "british-east-india-company.html": {
+      "files": {
+        "british-east-india-company.html": {
+          "gzip": 6947,
+          "raw": 16714
+        }
+      },
+      "total": {
+        "gzip": 7990,
+        "raw": 19222
+      }
+    },
+    "byzantine-empire.html": {
+      "files": {
+        "byzantine-empire.html": {
+          "gzip": 7188,
+          "raw": 17346
+        }
+      },
+      "total": {
+        "gzip": 8267,
+        "raw": 19948
+      }
+    },
+    "c-language.html": {
+      "files": {
+        "c-language.html": {
+          "gzip": 7537,
+          "raw": 18750
+        }
+      },
+      "total": {
+        "gzip": 8668,
+        "raw": 21563
+      }
+    },
+    "calculus.html": {
+      "files": {
+        "calculus.html": {
+          "gzip": 7366,
+          "raw": 18532
+        }
+      },
+      "total": {
+        "gzip": 8471,
+        "raw": 21312
+      }
+    },
+    "calligraphy.html": {
+      "files": {
+        "calligraphy.html": {
+          "gzip": 8131,
+          "raw": 19753
+        }
+      },
+      "total": {
+        "gzip": 9351,
+        "raw": 22716
+      }
+    },
+    "canals.html": {
+      "files": {
+        "canals.html": {
+          "gzip": 6862,
+          "raw": 16672
+        }
+      },
+      "total": {
+        "gzip": 7892,
+        "raw": 19173
+      }
+    },
+    "cancer-biology.html": {
+      "files": {
+        "cancer-biology.html": {
+          "gzip": 6830,
+          "raw": 16561
+        }
+      },
+      "total": {
+        "gzip": 7855,
+        "raw": 19046
+      }
+    },
+    "carnivorous-plants.html": {
+      "files": {
+        "carnivorous-plants.html": {
+          "gzip": 7458,
+          "raw": 18663
+        }
+      },
+      "total": {
+        "gzip": 8577,
+        "raw": 21463
+      }
+    },
+    "cells.html": {
+      "files": {
+        "cells.html": {
+          "gzip": 8307,
+          "raw": 20198
+        }
+      },
+      "total": {
+        "gzip": 9554,
+        "raw": 23228
+      }
+    },
+    "cement-and-concrete.html": {
+      "files": {
+        "cement-and-concrete.html": {
+          "gzip": 6466,
+          "raw": 15345
+        }
+      },
+      "total": {
+        "gzip": 7436,
+        "raw": 17647
+      }
+    },
+    "chaos-theory.html": {
+      "files": {
+        "chaos-theory.html": {
+          "gzip": 7061,
+          "raw": 17579
+        }
+      },
+      "total": {
+        "gzip": 8121,
+        "raw": 20216
+      }
+    },
+    "charcoal-and-fuel.html": {
+      "files": {
+        "charcoal-and-fuel.html": {
+          "gzip": 8336,
+          "raw": 20891
+        }
+      },
+      "total": {
+        "gzip": 9587,
+        "raw": 24025
+      }
+    },
+    "chess.html": {
+      "files": {
+        "chess.html": {
+          "gzip": 7781,
+          "raw": 18546
+        }
+      },
+      "total": {
+        "gzip": 8949,
+        "raw": 21328
+      }
+    },
+    "chili-peppers.html": {
+      "files": {
+        "chili-peppers.html": {
+          "gzip": 8164,
+          "raw": 19720
+        }
+      },
+      "total": {
+        "gzip": 9389,
+        "raw": 22678
+      }
+    },
+    "chili-sauces.html": {
+      "files": {
+        "chili-sauces.html": {
+          "gzip": 7622,
+          "raw": 18176
+        }
+      },
+      "total": {
+        "gzip": 8766,
+        "raw": 20903
+      }
+    },
+    "chocolate.html": {
+      "files": {
+        "chocolate.html": {
+          "gzip": 6348,
+          "raw": 14603
+        }
+      },
+      "total": {
+        "gzip": 7301,
+        "raw": 16794
+      }
+    },
+    "cinema-history.html": {
+      "files": {
+        "cinema-history.html": {
+          "gzip": 7876,
+          "raw": 18493
+        }
+      },
+      "total": {
+        "gzip": 9058,
+        "raw": 21267
+      }
+    },
+    "cinnamon.html": {
+      "files": {
+        "cinnamon.html": {
+          "gzip": 7074,
+          "raw": 16625
+        }
+      },
+      "total": {
+        "gzip": 8136,
+        "raw": 19119
+      }
+    },
+    "classical-music.html": {
+      "files": {
+        "classical-music.html": {
+          "gzip": 9259,
+          "raw": 24049
+        }
+      },
+      "total": {
+        "gzip": 10648,
+        "raw": 27657
+      }
+    },
+    "clean-water.html": {
+      "files": {
+        "clean-water.html": {
+          "gzip": 7252,
+          "raw": 17113
+        }
+      },
+      "total": {
+        "gzip": 8340,
+        "raw": 19680
+      }
+    },
+    "climate-change.html": {
+      "files": {
+        "climate-change.html": {
+          "gzip": 7335,
+          "raw": 17163
+        }
+      },
+      "total": {
+        "gzip": 8436,
+        "raw": 19738
+      }
+    },
+    "clocks.html": {
+      "files": {
+        "clocks.html": {
+          "gzip": 7220,
+          "raw": 17297
+        }
+      },
+      "total": {
+        "gzip": 8303,
+        "raw": 19892
+      }
+    },
+    "cloud-computing.html": {
+      "files": {
+        "cloud-computing.html": {
+          "gzip": 7166,
+          "raw": 17880
+        }
+      },
+      "total": {
+        "gzip": 8241,
+        "raw": 20562
+      }
+    },
+    "cloves.html": {
+      "files": {
+        "cloves.html": {
+          "gzip": 6555,
+          "raw": 14919
+        }
+      },
+      "total": {
+        "gzip": 7539,
+        "raw": 17157
+      }
+    },
+    "coconut.html": {
+      "files": {
+        "coconut.html": {
+          "gzip": 7507,
+          "raw": 17531
+        }
+      },
+      "total": {
+        "gzip": 8634,
+        "raw": 20161
+      }
+    },
+    "coffee.html": {
+      "files": {
+        "coffee.html": {
+          "gzip": 7970,
+          "raw": 18778
+        }
+      },
+      "total": {
+        "gzip": 9166,
+        "raw": 21595
+      }
+    },
+    "cold-war.html": {
+      "files": {
+        "cold-war.html": {
+          "gzip": 6973,
+          "raw": 16322
+        }
+      },
+      "total": {
+        "gzip": 8019,
+        "raw": 18771
+      }
+    },
+    "combinatorics.html": {
+      "files": {
+        "combinatorics.html": {
+          "gzip": 7129,
+          "raw": 17505
+        }
+      },
+      "total": {
+        "gzip": 8199,
+        "raw": 20131
+      }
+    },
+    "comets-asteroids.html": {
+      "files": {
+        "comets-asteroids.html": {
+          "gzip": 7695,
+          "raw": 18711
+        }
+      },
+      "total": {
+        "gzip": 8850,
+        "raw": 21518
+      }
+    },
+    "compilers.html": {
+      "files": {
+        "compilers.html": {
+          "gzip": 6528,
+          "raw": 16275
+        }
+      },
+      "total": {
+        "gzip": 7508,
+        "raw": 18717
+      }
+    },
+    "computer-graphics.html": {
+      "files": {
+        "computer-graphics.html": {
+          "gzip": 7605,
+          "raw": 18470
+        }
+      },
+      "total": {
+        "gzip": 8746,
+        "raw": 21241
+      }
+    },
+    "computer-memory.html": {
+      "files": {
+        "computer-memory.html": {
+          "gzip": 7065,
+          "raw": 16662
+        }
+      },
+      "total": {
+        "gzip": 8125,
+        "raw": 19162
+      }
+    },
+    "computer-networks.html": {
+      "files": {
+        "computer-networks.html": {
+          "gzip": 7534,
+          "raw": 18389
+        }
+      },
+      "total": {
+        "gzip": 8665,
+        "raw": 21148
+      }
+    },
+    "computer-vision.html": {
+      "files": {
+        "computer-vision.html": {
+          "gzip": 7306,
+          "raw": 17292
+        }
+      },
+      "total": {
+        "gzip": 8402,
+        "raw": 19886
+      }
+    },
+    "computers.html": {
+      "files": {
+        "computers.html": {
+          "gzip": 8964,
+          "raw": 22640
+        }
+      },
+      "total": {
+        "gzip": 10309,
+        "raw": 26036
+      }
+    },
+    "concrete.html": {
+      "files": {
+        "concrete.html": {
+          "gzip": 6476,
+          "raw": 15323
+        }
+      },
+      "total": {
+        "gzip": 7448,
+        "raw": 17622
+      }
+    },
+    "concurrency-models.html": {
+      "files": {
+        "concurrency-models.html": {
+          "gzip": 7203,
+          "raw": 18090
+        }
+      },
+      "total": {
+        "gzip": 8284,
+        "raw": 20804
+      }
+    },
+    "consensus-algorithms.html": {
+      "files": {
+        "consensus-algorithms.html": {
+          "gzip": 6576,
+          "raw": 15986
+        }
+      },
+      "total": {
+        "gzip": 7563,
+        "raw": 18384
+      }
+    },
+    "continents.html": {
+      "files": {
+        "continents.html": {
+          "gzip": 7413,
+          "raw": 18196
+        }
+      },
+      "total": {
+        "gzip": 8525,
+        "raw": 20926
+      }
+    },
+    "coral-reefs.html": {
+      "files": {
+        "coral-reefs.html": {
+          "gzip": 7134,
+          "raw": 16603
+        }
+      },
+      "total": {
+        "gzip": 8205,
+        "raw": 19094
+      }
+    },
+    "coral-triangle.html": {
+      "files": {
+        "coral-triangle.html": {
+          "gzip": 6418,
+          "raw": 15286
+        }
+      },
+      "total": {
+        "gzip": 7381,
+        "raw": 17579
+      }
+    },
+    "cpu-architecture.html": {
+      "files": {
+        "cpu-architecture.html": {
+          "gzip": 8333,
+          "raw": 20395
+        }
+      },
+      "total": {
+        "gzip": 9583,
+        "raw": 23455
+      }
+    },
+    "crispr-gene-editing.html": {
+      "files": {
+        "crispr-gene-editing.html": {
+          "gzip": 7535,
+          "raw": 17390
+        }
+      },
+      "total": {
+        "gzip": 8666,
+        "raw": 19999
+      }
+    },
+    "cryptography.html": {
+      "files": {
+        "cryptography.html": {
+          "gzip": 6893,
+          "raw": 16495
+        }
+      },
+      "total": {
+        "gzip": 7927,
+        "raw": 18970
+      }
+    },
+    "cybersecurity.html": {
+      "files": {
+        "cybersecurity.html": {
+          "gzip": 8009,
+          "raw": 18832
+        }
+      },
+      "total": {
+        "gzip": 9211,
+        "raw": 21657
+      }
+    },
+    "dangdut.html": {
+      "files": {
+        "dangdut.html": {
+          "gzip": 7254,
+          "raw": 17479
+        }
+      },
+      "total": {
+        "gzip": 8343,
+        "raw": 20101
+      }
+    },
+    "data-structures.html": {
+      "files": {
+        "data-structures.html": {
+          "gzip": 8063,
+          "raw": 19979
+        }
+      },
+      "total": {
+        "gzip": 9273,
+        "raw": 22976
+      }
+    },
+    "databases.html": {
+      "files": {
+        "databases.html": {
+          "gzip": 8187,
+          "raw": 20147
+        }
+      },
+      "total": {
+        "gzip": 9416,
+        "raw": 23170
+      }
+    },
+    "dayak.html": {
+      "files": {
+        "dayak.html": {
+          "gzip": 8249,
+          "raw": 20175
+        }
+      },
+      "total": {
+        "gzip": 9487,
+        "raw": 23202
+      }
+    },
+    "deep-sea.html": {
+      "files": {
+        "deep-sea.html": {
+          "gzip": 7107,
+          "raw": 17269
+        }
+      },
+      "total": {
+        "gzip": 8174,
+        "raw": 19860
+      }
+    },
+    "deforestation.html": {
+      "files": {
+        "deforestation.html": {
+          "gzip": 7967,
+          "raw": 20402
+        }
+      },
+      "total": {
+        "gzip": 9163,
+        "raw": 23463
+      }
+    },
+    "democracy.html": {
+      "files": {
+        "democracy.html": {
+          "gzip": 7455,
+          "raw": 17752
+        }
+      },
+      "total": {
+        "gzip": 8574,
+        "raw": 20415
+      }
+    },
+    "deserts.html": {
+      "files": {
+        "deserts.html": {
+          "gzip": 7010,
+          "raw": 16500
+        }
+      },
+      "total": {
+        "gzip": 8062,
+        "raw": 18975
+      }
+    },
+    "devops.html": {
+      "files": {
+        "devops.html": {
+          "gzip": 7297,
+          "raw": 17908
+        }
+      },
+      "total": {
+        "gzip": 8392,
+        "raw": 20595
+      }
+    },
+    "digestion.html": {
+      "files": {
+        "digestion.html": {
+          "gzip": 7363,
+          "raw": 18210
+        }
+      },
+      "total": {
+        "gzip": 8468,
+        "raw": 20942
+      }
+    },
+    "digital-logic.html": {
+      "files": {
+        "digital-logic.html": {
+          "gzip": 7258,
+          "raw": 18282
+        }
+      },
+      "total": {
+        "gzip": 8347,
+        "raw": 21025
+      }
+    },
+    "distributed-systems.html": {
+      "files": {
+        "distributed-systems.html": {
+          "gzip": 7378,
+          "raw": 18303
+        }
+      },
+      "total": {
+        "gzip": 8485,
+        "raw": 21049
+      }
+    },
+    "dna.html": {
+      "files": {
+        "dna.html": {
+          "gzip": 7497,
+          "raw": 17629
+        }
+      },
+      "total": {
+        "gzip": 8622,
+        "raw": 20274
+      }
+    },
+    "dns.html": {
+      "files": {
+        "dns.html": {
+          "gzip": 6356,
+          "raw": 15697
+        }
+      },
+      "total": {
+        "gzip": 7310,
+        "raw": 18052
+      }
+    },
+    "docker-kubernetes.html": {
+      "files": {
+        "docker-kubernetes.html": {
+          "gzip": 7149,
+          "raw": 17789
+        }
+      },
+      "total": {
+        "gzip": 8222,
+        "raw": 20458
+      }
+    },
+    "drones.html": {
+      "files": {
+        "drones.html": {
+          "gzip": 7444,
+          "raw": 17305
+        }
+      },
+      "total": {
+        "gzip": 8561,
+        "raw": 19901
+      }
+    },
+    "durian.html": {
+      "files": {
+        "durian.html": {
+          "gzip": 6857,
+          "raw": 16338
+        }
+      },
+      "total": {
+        "gzip": 7886,
+        "raw": 18789
+      }
+    },
+    "dutch-colonial-era.html": {
+      "files": {
+        "dutch-colonial-era.html": {
+          "gzip": 8163,
+          "raw": 20342
+        }
+      },
+      "total": {
+        "gzip": 9388,
+        "raw": 23394
+      }
+    },
+    "dutch-east-india-company.html": {
+      "files": {
+        "dutch-east-india-company.html": {
+          "gzip": 6890,
+          "raw": 16656
+        }
+      },
+      "total": {
+        "gzip": 7924,
+        "raw": 19155
+      }
+    },
+    "earthquakes.html": {
+      "files": {
+        "earthquakes.html": {
+          "gzip": 7044,
+          "raw": 17092
+        }
+      },
+      "total": {
+        "gzip": 8101,
+        "raw": 19656
+      }
+    },
+    "easter-island.html": {
+      "files": {
+        "easter-island.html": {
+          "gzip": 6486,
+          "raw": 15432
+        }
+      },
+      "total": {
+        "gzip": 7459,
+        "raw": 17747
+      }
+    },
+    "ecosystems.html": {
+      "files": {
+        "ecosystems.html": {
+          "gzip": 7201,
+          "raw": 17555
+        }
+      },
+      "total": {
+        "gzip": 8282,
+        "raw": 20189
+      }
+    },
+    "education.html": {
+      "files": {
+        "education.html": {
+          "gzip": 7948,
+          "raw": 19012
+        }
+      },
+      "total": {
+        "gzip": 9141,
+        "raw": 21864
+      }
+    },
+    "el-nino.html": {
+      "files": {
+        "el-nino.html": {
+          "gzip": 5551,
+          "raw": 13578
+        }
+      },
+      "total": {
+        "gzip": 6384,
+        "raw": 15615
+      }
+    },
+    "electric-vehicles.html": {
+      "files": {
+        "electric-vehicles.html": {
+          "gzip": 7599,
+          "raw": 18176
+        }
+      },
+      "total": {
+        "gzip": 8739,
+        "raw": 20903
+      }
+    },
+    "electricity-reboot.html": {
+      "files": {
+        "electricity-reboot.html": {
+          "gzip": 8664,
+          "raw": 21747
+        }
+      },
+      "total": {
+        "gzip": 9964,
+        "raw": 25010
+      }
+    },
+    "electricity.html": {
+      "files": {
+        "electricity.html": {
+          "gzip": 7059,
+          "raw": 16606
+        }
+      },
+      "total": {
+        "gzip": 8118,
+        "raw": 19097
+      }
+    },
+    "electronic-music.html": {
+      "files": {
+        "electronic-music.html": {
+          "gzip": 7681,
+          "raw": 18285
+        }
+      },
+      "total": {
+        "gzip": 8834,
+        "raw": 21028
+      }
+    },
+    "electronics-basics.html": {
+      "files": {
+        "electronics-basics.html": {
+          "gzip": 8287,
+          "raw": 20789
+        }
+      },
+      "total": {
+        "gzip": 9531,
+        "raw": 23908
+      }
+    },
+    "elevators.html": {
+      "files": {
+        "elevators.html": {
+          "gzip": 7960,
+          "raw": 19444
+        }
+      },
+      "total": {
+        "gzip": 9154,
+        "raw": 22361
+      }
+    },
+    "enzymes.html": {
+      "files": {
+        "enzymes.html": {
+          "gzip": 6565,
+          "raw": 15383
+        }
+      },
+      "total": {
+        "gzip": 7550,
+        "raw": 17691
+      }
+    },
+    "epigenetics.html": {
+      "files": {
+        "epigenetics.html": {
+          "gzip": 7119,
+          "raw": 17914
+        }
+      },
+      "total": {
+        "gzip": 8187,
+        "raw": 20602
+      }
+    },
+    "esports.html": {
+      "files": {
+        "esports.html": {
+          "gzip": 7968,
+          "raw": 18824
+        }
+      },
+      "total": {
+        "gzip": 9164,
+        "raw": 21648
+      }
+    },
+    "evolution.html": {
+      "files": {
+        "evolution.html": {
+          "gzip": 6924,
+          "raw": 16925
+        }
+      },
+      "total": {
+        "gzip": 7963,
+        "raw": 19464
+      }
+    },
+    "exercise.html": {
+      "files": {
+        "exercise.html": {
+          "gzip": 7637,
+          "raw": 18563
+        }
+      },
+      "total": {
+        "gzip": 8783,
+        "raw": 21348
+      }
+    },
+    "fermentation.html": {
+      "files": {
+        "fermentation.html": {
+          "gzip": 7307,
+          "raw": 17715
+        }
+      },
+      "total": {
+        "gzip": 8404,
+        "raw": 20373
+      }
+    },
+    "fermented-foods.html": {
+      "files": {
+        "fermented-foods.html": {
+          "gzip": 7061,
+          "raw": 17010
+        }
+      },
+      "total": {
+        "gzip": 8121,
+        "raw": 19562
+      }
+    },
+    "fire-from-scratch.html": {
+      "files": {
+        "fire-from-scratch.html": {
+          "gzip": 8070,
+          "raw": 19742
+        }
+      },
+      "total": {
+        "gzip": 9281,
+        "raw": 22704
+      }
+    },
+    "fluid-dynamics.html": {
+      "files": {
+        "fluid-dynamics.html": {
+          "gzip": 7461,
+          "raw": 18659
+        }
+      },
+      "total": {
+        "gzip": 8581,
+        "raw": 21458
+      }
+    },
+    "food-preservation.html": {
+      "files": {
+        "food-preservation.html": {
+          "gzip": 7505,
+          "raw": 18097
+        }
+      },
+      "total": {
+        "gzip": 8631,
+        "raw": 20812
+      }
+    },
+    "football.html": {
+      "files": {
+        "football.html": {
+          "gzip": 7421,
+          "raw": 16899
+        }
+      },
+      "total": {
+        "gzip": 8535,
+        "raw": 19434
+      }
+    },
+    "formula-1.html": {
+      "files": {
+        "formula-1.html": {
+          "gzip": 6930,
+          "raw": 16424
+        }
+      },
+      "total": {
+        "gzip": 7970,
+        "raw": 18888
+      }
+    },
+    "fractals.html": {
+      "files": {
+        "fractals.html": {
+          "gzip": 8363,
+          "raw": 21397
+        }
+      },
+      "total": {
+        "gzip": 9618,
+        "raw": 24607
+      }
+    },
+    "functional-programming.html": {
+      "files": {
+        "functional-programming.html": {
+          "gzip": 6882,
+          "raw": 17159
+        }
+      },
+      "total": {
+        "gzip": 7915,
+        "raw": 19733
+      }
+    },
+    "fungi.html": {
+      "files": {
+        "fungi.html": {
+          "gzip": 7310,
+          "raw": 17353
+        }
+      },
+      "total": {
+        "gzip": 8407,
+        "raw": 19956
+      }
+    },
+    "fusion-energy.html": {
+      "files": {
+        "fusion-energy.html": {
+          "gzip": 6931,
+          "raw": 16794
+        }
+      },
+      "total": {
+        "gzip": 7971,
+        "raw": 19314
+      }
+    },
+    "game-theory.html": {
+      "files": {
+        "game-theory.html": {
+          "gzip": 6828,
+          "raw": 16551
+        }
+      },
+      "total": {
+        "gzip": 7853,
+        "raw": 19034
+      }
+    },
+    "gamelan.html": {
+      "files": {
+        "gamelan.html": {
+          "gzip": 7412,
+          "raw": 18372
+        }
+      },
+      "total": {
+        "gzip": 8524,
+        "raw": 21128
+      }
+    },
+    "garbage-collection.html": {
+      "files": {
+        "garbage-collection.html": {
+          "gzip": 6536,
+          "raw": 16607
+        }
+      },
+      "total": {
+        "gzip": 7517,
+        "raw": 19099
+      }
+    },
+    "garuda-indonesia.html": {
+      "files": {
+        "garuda-indonesia.html": {
+          "gzip": 6045,
+          "raw": 14663
+        }
+      },
+      "total": {
+        "gzip": 6952,
+        "raw": 16863
+      }
+    },
+    "genetics.html": {
+      "files": {
+        "genetics.html": {
+          "gzip": 7133,
+          "raw": 17248
+        }
+      },
+      "total": {
+        "gzip": 8203,
+        "raw": 19836
+      }
+    },
+    "geometry.html": {
+      "files": {
+        "geometry.html": {
+          "gzip": 6830,
+          "raw": 16692
+        }
+      },
+      "total": {
+        "gzip": 7855,
+        "raw": 19196
+      }
+    },
+    "germ-theory.html": {
+      "files": {
+        "germ-theory.html": {
+          "gzip": 7553,
+          "raw": 18518
+        }
+      },
+      "total": {
+        "gzip": 8686,
+        "raw": 21296
+      }
+    },
+    "glaciers.html": {
+      "files": {
+        "glaciers.html": {
+          "gzip": 7425,
+          "raw": 17934
+        }
+      },
+      "total": {
+        "gzip": 8539,
+        "raw": 20625
+      }
+    },
+    "glass-from-scratch.html": {
+      "files": {
+        "glass-from-scratch.html": {
+          "gzip": 7727,
+          "raw": 18618
+        }
+      },
+      "total": {
+        "gzip": 8887,
+        "raw": 21411
+      }
+    },
+    "glass.html": {
+      "files": {
+        "glass.html": {
+          "gzip": 7471,
+          "raw": 18060
+        }
+      },
+      "total": {
+        "gzip": 8592,
+        "raw": 20769
+      }
+    },
+    "gojek-superapps.html": {
+      "files": {
+        "gojek-superapps.html": {
+          "gzip": 8449,
+          "raw": 22653
+        }
+      },
+      "total": {
+        "gzip": 9717,
+        "raw": 26051
+      }
+    },
+    "gothic-architecture.html": {
+      "files": {
+        "gothic-architecture.html": {
+          "gzip": 6978,
+          "raw": 17442
+        }
+      },
+      "total": {
+        "gzip": 8025,
+        "raw": 20059
+      }
+    },
+    "gps.html": {
+      "files": {
+        "gps.html": {
+          "gzip": 6878,
+          "raw": 16567
+        }
+      },
+      "total": {
+        "gzip": 7910,
+        "raw": 19053
+      }
+    },
+    "graph-theory.html": {
+      "files": {
+        "graph-theory.html": {
+          "gzip": 6332,
+          "raw": 15090
+        }
+      },
+      "total": {
+        "gzip": 7282,
+        "raw": 17354
+      }
+    },
+    "gravity.html": {
+      "files": {
+        "gravity.html": {
+          "gzip": 6793,
+          "raw": 16506
+        }
+      },
+      "total": {
+        "gzip": 7812,
+        "raw": 18982
+      }
+    },
+    "great-cities-jakarta.html": {
+      "files": {
+        "great-cities-jakarta.html": {
+          "gzip": 6259,
+          "raw": 14632
+        }
+      },
+      "total": {
+        "gzip": 7198,
+        "raw": 16827
+      }
+    },
+    "groundwater.html": {
+      "files": {
+        "groundwater.html": {
+          "gzip": 7090,
+          "raw": 17331
+        }
+      },
+      "total": {
+        "gzip": 8154,
+        "raw": 19931
+      }
+    },
+    "heart.html": {
+      "files": {
+        "heart.html": {
+          "gzip": 7644,
+          "raw": 19493
+        }
+      },
+      "total": {
+        "gzip": 8791,
+        "raw": 22417
+      }
+    },
+    "himalayas.html": {
+      "files": {
+        "himalayas.html": {
+          "gzip": 7453,
+          "raw": 17800
+        }
+      },
+      "total": {
+        "gzip": 8571,
+        "raw": 20470
+      }
+    },
+    "hip-hop-history.html": {
+      "files": {
+        "hip-hop-history.html": {
+          "gzip": 7081,
+          "raw": 16655
+        }
+      },
+      "total": {
+        "gzip": 8144,
+        "raw": 19154
+      }
+    },
+    "hormones.html": {
+      "files": {
+        "hormones.html": {
+          "gzip": 7063,
+          "raw": 16865
+        }
+      },
+      "total": {
+        "gzip": 8123,
+        "raw": 19395
+      }
+    },
+    "human-immune-system.html": {
+      "files": {
+        "human-immune-system.html": {
+          "gzip": 7575,
+          "raw": 19264
+        }
+      },
+      "total": {
+        "gzip": 8712,
+        "raw": 22154
+      }
+    },
+    "hydrothermal-vents.html": {
+      "files": {
+        "hydrothermal-vents.html": {
+          "gzip": 6950,
+          "raw": 16703
+        }
+      },
+      "total": {
+        "gzip": 7993,
+        "raw": 19209
+      }
+    },
+    "inca-empire.html": {
+      "files": {
+        "inca-empire.html": {
+          "gzip": 7144,
+          "raw": 16629
+        }
+      },
+      "total": {
+        "gzip": 8216,
+        "raw": 19124
+      }
+    },
+    "index.html": {
+      "files": {
+        "index.html": {
+          "gzip": 6686,
+          "raw": 25897
+        }
+      },
+      "total": {
+        "gzip": 7689,
+        "raw": 29782
+      }
+    },
+    "indonesian-archipelago.html": {
+      "files": {
+        "indonesian-archipelago.html": {
+          "gzip": 8016,
+          "raw": 19037
+        }
+      },
+      "total": {
+        "gzip": 9219,
+        "raw": 21893
+      }
+    },
+    "indonesian-cinema.html": {
+      "files": {
+        "indonesian-cinema.html": {
+          "gzip": 7697,
+          "raw": 18303
+        }
+      },
+      "total": {
+        "gzip": 8852,
+        "raw": 21049
+      }
+    },
+    "indonesian-independence.html": {
+      "files": {
+        "indonesian-independence.html": {
+          "gzip": 6959,
+          "raw": 17193
+        }
+      },
+      "total": {
+        "gzip": 8003,
+        "raw": 19772
+      }
+    },
+    "indonesian-literature.html": {
+      "files": {
+        "indonesian-literature.html": {
+          "gzip": 7004,
+          "raw": 16455
+        }
+      },
+      "total": {
+        "gzip": 8055,
+        "raw": 18924
+      }
+    },
+    "industrial-revolution.html": {
+      "files": {
+        "industrial-revolution.html": {
+          "gzip": 6931,
+          "raw": 17065
+        }
+      },
+      "total": {
+        "gzip": 7971,
+        "raw": 19625
+      }
+    },
+    "industrial-robots.html": {
+      "files": {
+        "industrial-robots.html": {
+          "gzip": 7021,
+          "raw": 16963
+        }
+      },
+      "total": {
+        "gzip": 8075,
+        "raw": 19508
+      }
+    },
+    "inflation.html": {
+      "files": {
+        "inflation.html": {
+          "gzip": 7188,
+          "raw": 17549
+        }
+      },
+      "total": {
+        "gzip": 8267,
+        "raw": 20182
+      }
+    },
+    "information-theory.html": {
+      "files": {
+        "information-theory.html": {
+          "gzip": 7396,
+          "raw": 18735
+        }
+      },
+      "total": {
+        "gzip": 8506,
+        "raw": 21546
+      }
+    },
+    "ink-and-writing.html": {
+      "files": {
+        "ink-and-writing.html": {
+          "gzip": 8521,
+          "raw": 21140
+        }
+      },
+      "total": {
+        "gzip": 9800,
+        "raw": 24311
+      }
+    },
+    "integrated-circuits.html": {
+      "files": {
+        "integrated-circuits.html": {
+          "gzip": 5988,
+          "raw": 13771
+        }
+      },
+      "total": {
+        "gzip": 6887,
+        "raw": 15837
+      }
+    },
+    "internet-history.html": {
+      "files": {
+        "internet-history.html": {
+          "gzip": 7430,
+          "raw": 17771
+        }
+      },
+      "total": {
+        "gzip": 8545,
+        "raw": 20437
+      }
+    },
+    "internet-of-things.html": {
+      "files": {
+        "internet-of-things.html": {
+          "gzip": 7557,
+          "raw": 18302
+        }
+      },
+      "total": {
+        "gzip": 8691,
+        "raw": 21048
+      }
+    },
+    "invasive-species.html": {
+      "files": {
+        "invasive-species.html": {
+          "gzip": 7454,
+          "raw": 17967
+        }
+      },
+      "total": {
+        "gzip": 8573,
+        "raw": 20663
+      }
+    },
+    "islamic-architecture.html": {
+      "files": {
+        "islamic-architecture.html": {
+          "gzip": 8197,
+          "raw": 20584
+        }
+      },
+      "total": {
+        "gzip": 9427,
+        "raw": 23672
+      }
+    },
+    "islamic-golden-age.html": {
+      "files": {
+        "islamic-golden-age.html": {
+          "gzip": 8443,
+          "raw": 20347
+        }
+      },
+      "total": {
+        "gzip": 9710,
+        "raw": 23400
+      }
+    },
+    "jamu.html": {
+      "files": {
+        "jamu.html": {
+          "gzip": 8436,
+          "raw": 20492
+        }
+      },
+      "total": {
+        "gzip": 9702,
+        "raw": 23566
+      }
+    },
+    "japanese-occupation-indonesia.html": {
+      "files": {
+        "japanese-occupation-indonesia.html": {
+          "gzip": 6328,
+          "raw": 15110
+        }
+      },
+      "total": {
+        "gzip": 7278,
+        "raw": 17377
+      }
+    },
+    "java.html": {
+      "files": {
+        "java.html": {
+          "gzip": 7031,
+          "raw": 16655
+        }
+      },
+      "total": {
+        "gzip": 8086,
+        "raw": 19154
+      }
+    },
+    "javanese-language.html": {
+      "files": {
+        "javanese-language.html": {
+          "gzip": 7553,
+          "raw": 18926
+        }
+      },
+      "total": {
+        "gzip": 8686,
+        "raw": 21765
+      }
+    },
+    "javascript-language.html": {
+      "files": {
+        "javascript-language.html": {
+          "gzip": 6962,
+          "raw": 17182
+        }
+      },
+      "total": {
+        "gzip": 8007,
+        "raw": 19760
+      }
+    },
+    "jazz.html": {
+      "files": {
+        "jazz.html": {
+          "gzip": 8080,
+          "raw": 19107
+        }
+      },
+      "total": {
+        "gzip": 9292,
+        "raw": 21974
+      }
+    },
+    "jupiter.html": {
+      "files": {
+        "jupiter.html": {
+          "gzip": 6764,
+          "raw": 16900
+        }
+      },
+      "total": {
+        "gzip": 7779,
+        "raw": 19435
+      }
+    },
+    "kecak.html": {
+      "files": {
+        "kecak.html": {
+          "gzip": 7258,
+          "raw": 17504
+        }
+      },
+      "total": {
+        "gzip": 8347,
+        "raw": 20130
+      }
+    },
+    "keris.html": {
+      "files": {
+        "keris.html": {
+          "gzip": 7244,
+          "raw": 17535
+        }
+      },
+      "total": {
+        "gzip": 8331,
+        "raw": 20166
+      }
+    },
+    "keroncong.html": {
+      "files": {
+        "keroncong.html": {
+          "gzip": 7382,
+          "raw": 18387
+        }
+      },
+      "total": {
+        "gzip": 8490,
+        "raw": 21146
+      }
+    },
+    "khmer-empire.html": {
+      "files": {
+        "khmer-empire.html": {
+          "gzip": 6312,
+          "raw": 14889
+        }
+      },
+      "total": {
+        "gzip": 7259,
+        "raw": 17123
+      }
+    },
+    "komodo-dragon.html": {
+      "files": {
+        "komodo-dragon.html": {
+          "gzip": 7080,
+          "raw": 16513
+        }
+      },
+      "total": {
+        "gzip": 8142,
+        "raw": 18990
+      }
+    },
+    "kopi-indonesia.html": {
+      "files": {
+        "kopi-indonesia.html": {
+          "gzip": 7826,
+          "raw": 19379
+        }
+      },
+      "total": {
+        "gzip": 9000,
+        "raw": 22286
+      }
+    },
+    "krakatoa.html": {
+      "files": {
+        "krakatoa.html": {
+          "gzip": 7206,
+          "raw": 17245
+        }
+      },
+      "total": {
+        "gzip": 8287,
+        "raw": 19832
+      }
+    },
+    "lake-toba.html": {
+      "files": {
+        "lake-toba.html": {
+          "gzip": 6506,
+          "raw": 16375
+        }
+      },
+      "total": {
+        "gzip": 7482,
+        "raw": 18832
+      }
+    },
+    "languages.html": {
+      "files": {
+        "languages.html": {
+          "gzip": 7471,
+          "raw": 18247
+        }
+      },
+      "total": {
+        "gzip": 8592,
+        "raw": 20985
+      }
+    },
+    "large-language-models.html": {
+      "files": {
+        "large-language-models.html": {
+          "gzip": 7046,
+          "raw": 16224
+        }
+      },
+      "total": {
+        "gzip": 8103,
+        "raw": 18658
+      }
+    },
+    "leather-and-tanning.html": {
+      "files": {
+        "leather-and-tanning.html": {
+          "gzip": 7609,
+          "raw": 18727
+        }
+      },
+      "total": {
+        "gzip": 8751,
+        "raw": 21537
+      }
+    },
+    "light.html": {
+      "files": {
+        "light.html": {
+          "gzip": 7922,
+          "raw": 19397
+        }
+      },
+      "total": {
+        "gzip": 9111,
+        "raw": 22307
+      }
+    },
+    "lighthouses.html": {
+      "files": {
+        "lighthouses.html": {
+          "gzip": 7172,
+          "raw": 17332
+        }
+      },
+      "total": {
+        "gzip": 8248,
+        "raw": 19932
+      }
+    },
+    "linux.html": {
+      "files": {
+        "linux.html": {
+          "gzip": 7064,
+          "raw": 16986
+        }
+      },
+      "total": {
+        "gzip": 8124,
+        "raw": 19534
+      }
+    },
+    "machine-learning.html": {
+      "files": {
+        "machine-learning.html": {
+          "gzip": 8186,
+          "raw": 19501
+        }
+      },
+      "total": {
+        "gzip": 9414,
+        "raw": 22427
+      }
+    },
+    "magnetism.html": {
+      "files": {
+        "magnetism.html": {
+          "gzip": 6746,
+          "raw": 16558
+        }
+      },
+      "total": {
+        "gzip": 7758,
+        "raw": 19042
+      }
+    },
+    "majapahit.html": {
+      "files": {
+        "majapahit.html": {
+          "gzip": 6732,
+          "raw": 16210
+        }
+      },
+      "total": {
+        "gzip": 7742,
+        "raw": 18642
+      }
+    },
+    "makassar.html": {
+      "files": {
+        "makassar.html": {
+          "gzip": 7686,
+          "raw": 18955
+        }
+      },
+      "total": {
+        "gzip": 8839,
+        "raw": 21799
+      }
+    },
+    "malacca-sultanate.html": {
+      "files": {
+        "malacca-sultanate.html": {
+          "gzip": 6891,
+          "raw": 16612
+        }
+      },
+      "total": {
+        "gzip": 7925,
+        "raw": 19104
+      }
+    },
+    "mali-empire.html": {
+      "files": {
+        "mali-empire.html": {
+          "gzip": 7362,
+          "raw": 18407
+        }
+      },
+      "total": {
+        "gzip": 8467,
+        "raw": 21169
+      }
+    },
+    "mangroves.html": {
+      "files": {
+        "mangroves.html": {
+          "gzip": 8482,
+          "raw": 21396
+        }
+      },
+      "total": {
+        "gzip": 9755,
+        "raw": 24606
+      }
+    },
+    "marathon.html": {
+      "files": {
+        "marathon.html": {
+          "gzip": 6852,
+          "raw": 15713
+        }
+      },
+      "total": {
+        "gzip": 7880,
+        "raw": 18070
+      }
+    },
+    "mars.html": {
+      "files": {
+        "mars.html": {
+          "gzip": 6517,
+          "raw": 15314
+        }
+      },
+      "total": {
+        "gzip": 7495,
+        "raw": 17612
+      }
+    },
+    "martial-arts-history.html": {
+      "files": {
+        "martial-arts-history.html": {
+          "gzip": 7726,
+          "raw": 18353
+        }
+      },
+      "total": {
+        "gzip": 8885,
+        "raw": 21106
+      }
+    },
+    "materials-science.html": {
+      "files": {
+        "materials-science.html": {
+          "gzip": 7906,
+          "raw": 19631
+        }
+      },
+      "total": {
+        "gzip": 9092,
+        "raw": 22576
+      }
+    },
+    "mathematical-logic.html": {
+      "files": {
+        "mathematical-logic.html": {
+          "gzip": 6735,
+          "raw": 16872
+        }
+      },
+      "total": {
+        "gzip": 7746,
+        "raw": 19403
+      }
+    },
+    "maya-civilization.html": {
+      "files": {
+        "maya-civilization.html": {
+          "gzip": 7199,
+          "raw": 17316
+        }
+      },
+      "total": {
+        "gzip": 8279,
+        "raw": 19914
+      }
+    },
+    "medan.html": {
+      "files": {
+        "medan.html": {
+          "gzip": 7097,
+          "raw": 17700
+        }
+      },
+      "total": {
+        "gzip": 8162,
+        "raw": 20355
+      }
+    },
+    "meditation.html": {
+      "files": {
+        "meditation.html": {
+          "gzip": 6893,
+          "raw": 16059
+        }
+      },
+      "total": {
+        "gzip": 7927,
+        "raw": 18468
+      }
+    },
+    "meiji-restoration.html": {
+      "files": {
+        "meiji-restoration.html": {
+          "gzip": 7526,
+          "raw": 18356
+        }
+      },
+      "total": {
+        "gzip": 8655,
+        "raw": 21110
+      }
+    },
+    "mental-health.html": {
+      "files": {
+        "mental-health.html": {
+          "gzip": 8362,
+          "raw": 20598
+        }
+      },
+      "total": {
+        "gzip": 9617,
+        "raw": 23688
+      }
+    },
+    "metabolism.html": {
+      "files": {
+        "metabolism.html": {
+          "gzip": 8083,
+          "raw": 19884
+        }
+      },
+      "total": {
+        "gzip": 9296,
+        "raw": 22867
+      }
+    },
+    "microbiology.html": {
+      "files": {
+        "microbiology.html": {
+          "gzip": 7621,
+          "raw": 17890
+        }
+      },
+      "total": {
+        "gzip": 8765,
+        "raw": 20574
+      }
+    },
+    "microcontrollers.html": {
+      "files": {
+        "microcontrollers.html": {
+          "gzip": 7205,
+          "raw": 17655
+        }
+      },
+      "total": {
+        "gzip": 8286,
+        "raw": 20304
+      }
+    },
+    "microservices.html": {
+      "files": {
+        "microservices.html": {
+          "gzip": 6893,
+          "raw": 16942
+        }
+      },
+      "total": {
+        "gzip": 7927,
+        "raw": 19484
+      }
+    },
+    "milky-way.html": {
+      "files": {
+        "milky-way.html": {
+          "gzip": 6591,
+          "raw": 16334
+        }
+      },
+      "total": {
+        "gzip": 7580,
+        "raw": 18785
+      }
+    },
+    "minangkabau.html": {
+      "files": {
+        "minangkabau.html": {
+          "gzip": 7799,
+          "raw": 19677
+        }
+      },
+      "total": {
+        "gzip": 8969,
+        "raw": 22629
+      }
+    },
+    "minimalism.html": {
+      "files": {
+        "minimalism.html": {
+          "gzip": 7116,
+          "raw": 16764
+        }
+      },
+      "total": {
+        "gzip": 8184,
+        "raw": 19279
+      }
+    },
+    "modern-encryption.html": {
+      "files": {
+        "modern-encryption.html": {
+          "gzip": 6695,
+          "raw": 16313
+        }
+      },
+      "total": {
+        "gzip": 7700,
+        "raw": 18760
+      }
+    },
+    "money.html": {
+      "files": {
+        "money.html": {
+          "gzip": 7089,
+          "raw": 16927
+        }
+      },
+      "total": {
+        "gzip": 8153,
+        "raw": 19467
+      }
+    },
+    "mongol-empire.html": {
+      "files": {
+        "mongol-empire.html": {
+          "gzip": 6974,
+          "raw": 16640
+        }
+      },
+      "total": {
+        "gzip": 8021,
+        "raw": 19136
+      }
+    },
+    "monsoon.html": {
+      "files": {
+        "monsoon.html": {
+          "gzip": 7745,
+          "raw": 18876
+        }
+      },
+      "total": {
+        "gzip": 8907,
+        "raw": 21708
+      }
+    },
+    "moon.html": {
+      "files": {
+        "moon.html": {
+          "gzip": 6810,
+          "raw": 16438
+        }
+      },
+      "total": {
+        "gzip": 7832,
+        "raw": 18904
+      }
+    },
+    "motogp.html": {
+      "files": {
+        "motogp.html": {
+          "gzip": 6764,
+          "raw": 16454
+        }
+      },
+      "total": {
+        "gzip": 7779,
+        "raw": 18923
+      }
+    },
+    "mount-bromo.html": {
+      "files": {
+        "mount-bromo.html": {
+          "gzip": 7344,
+          "raw": 17905
+        }
+      },
+      "total": {
+        "gzip": 8446,
+        "raw": 20591
+      }
+    },
+    "mughal-empire.html": {
+      "files": {
+        "mughal-empire.html": {
+          "gzip": 6384,
+          "raw": 14688
+        }
+      },
+      "total": {
+        "gzip": 7342,
+        "raw": 16892
+      }
+    },
+    "mv-chapter-1.html": {
+      "files": {
+        "mv-chapter-1.html": {
+          "gzip": 4960,
+          "raw": 11313
+        }
+      },
+      "total": {
+        "gzip": 5704,
+        "raw": 13010
+      }
+    },
+    "mv-chapter-2.html": {
+      "files": {
+        "mv-chapter-2.html": {
+          "gzip": 4734,
+          "raw": 10575
+        }
+      },
+      "total": {
+        "gzip": 5445,
+        "raw": 12162
+      }
+    },
+    "mv-chapter-3.html": {
+      "files": {
+        "mv-chapter-3.html": {
+          "gzip": 4994,
+          "raw": 12335
+        }
+      },
+      "total": {
+        "gzip": 5744,
+        "raw": 14186
+      }
+    },
+    "mv-chapter-4.html": {
+      "files": {
+        "mv-chapter-4.html": {
+          "gzip": 4926,
+          "raw": 11947
+        }
+      },
+      "total": {
+        "gzip": 5665,
+        "raw": 13740
+      }
+    },
+    "mv-chapter-5.html": {
+      "files": {
+        "mv-chapter-5.html": {
+          "gzip": 4740,
+          "raw": 11291
+        }
+      },
+      "total": {
+        "gzip": 5451,
+        "raw": 12985
+      }
+    },
+    "mv-chapter-6.html": {
+      "files": {
+        "mv-chapter-6.html": {
+          "gzip": 4569,
+          "raw": 10602
+        }
+      },
+      "total": {
+        "gzip": 5255,
+        "raw": 12193
+      }
+    },
+    "mv-chapter-7.html": {
+      "files": {
+        "mv-chapter-7.html": {
+          "gzip": 3891,
+          "raw": 8816
+        }
+      },
+      "total": {
+        "gzip": 4475,
+        "raw": 10139
+      }
+    },
+    "mv-chapter-8.html": {
+      "files": {
+        "mv-chapter-8.html": {
+          "gzip": 4089,
+          "raw": 9283
+        }
+      },
+      "total": {
+        "gzip": 4703,
+        "raw": 10676
+      }
+    },
+    "mv-char-kellan-irie.html": {
+      "files": {
+        "mv-char-kellan-irie.html": {
+          "gzip": 4142,
+          "raw": 8989
+        }
+      },
+      "total": {
+        "gzip": 4764,
+        "raw": 10338
+      }
+    },
+    "mv-char-penultima.html": {
+      "files": {
+        "mv-char-penultima.html": {
+          "gzip": 3724,
+          "raw": 8081
+        }
+      },
+      "total": {
+        "gzip": 4283,
+        "raw": 9294
+      }
+    },
+    "mv-char-tamsin-vreel.html": {
+      "files": {
+        "mv-char-tamsin-vreel.html": {
+          "gzip": 3983,
+          "raw": 8955
+        }
+      },
+      "total": {
+        "gzip": 4581,
+        "raw": 10299
+      }
+    },
+    "mv-faction-cartographers.html": {
+      "files": {
+        "mv-faction-cartographers.html": {
+          "gzip": 4139,
+          "raw": 9553
+        }
+      },
+      "total": {
+        "gzip": 4760,
+        "raw": 10986
+      }
+    },
+    "mv-faction-chronoclade.html": {
+      "files": {
+        "mv-faction-chronoclade.html": {
+          "gzip": 3914,
+          "raw": 8964
+        }
+      },
+      "total": {
+        "gzip": 4502,
+        "raw": 10309
+      }
+    },
+    "mv-faction-weavers.html": {
+      "files": {
+        "mv-faction-weavers.html": {
+          "gzip": 4574,
+          "raw": 10743
+        }
+      },
+      "total": {
+        "gzip": 5261,
+        "raw": 12355
+      }
+    },
+    "mv-splinterwake.html": {
+      "files": {
+        "mv-splinterwake.html": {
+          "gzip": 3270,
+          "raw": 6987
+        }
+      },
+      "total": {
+        "gzip": 3761,
+        "raw": 8036
+      }
+    },
+    "mv-world-rules.html": {
+      "files": {
+        "mv-world-rules.html": {
+          "gzip": 3592,
+          "raw": 7977
+        }
+      },
+      "total": {
+        "gzip": 4131,
+        "raw": 9174
+      }
+    },
+    "nanotechnology.html": {
+      "files": {
+        "nanotechnology.html": {
+          "gzip": 7031,
+          "raw": 16631
+        }
+      },
+      "total": {
+        "gzip": 8086,
+        "raw": 19126
+      }
+    },
+    "nasi-goreng.html": {
+      "files": {
+        "nasi-goreng.html": {
+          "gzip": 7380,
+          "raw": 18059
+        }
+      },
+      "total": {
+        "gzip": 8487,
+        "raw": 20768
+      }
+    },
+    "natural-language-processing.html": {
+      "files": {
+        "natural-language-processing.html": {
+          "gzip": 6572,
+          "raw": 15647
+        }
+      },
+      "total": {
+        "gzip": 7558,
+        "raw": 17995
+      }
+    },
+    "navigation-reboot.html": {
+      "files": {
+        "navigation-reboot.html": {
+          "gzip": 7421,
+          "raw": 17584
+        }
+      },
+      "total": {
+        "gzip": 8535,
+        "raw": 20222
+      }
+    },
+    "nervous-system.html": {
+      "files": {
+        "nervous-system.html": {
+          "gzip": 7000,
+          "raw": 16863
+        }
+      },
+      "total": {
+        "gzip": 8050,
+        "raw": 19393
+      }
+    },
+    "neural-networks.html": {
+      "files": {
+        "neural-networks.html": {
+          "gzip": 8223,
+          "raw": 20114
+        }
+      },
+      "total": {
+        "gzip": 9457,
+        "raw": 23132
+      }
+    },
+    "neurons.html": {
+      "files": {
+        "neurons.html": {
+          "gzip": 7993,
+          "raw": 19688
+        }
+      },
+      "total": {
+        "gzip": 9192,
+        "raw": 22642
+      }
+    },
+    "nosql-databases.html": {
+      "files": {
+        "nosql-databases.html": {
+          "gzip": 7493,
+          "raw": 18533
+        }
+      },
+      "total": {
+        "gzip": 8617,
+        "raw": 21313
+      }
+    },
+    "nutrition.html": {
+      "files": {
+        "nutrition.html": {
+          "gzip": 8091,
+          "raw": 19693
+        }
+      },
+      "total": {
+        "gzip": 9305,
+        "raw": 22647
+      }
+    },
+    "object-oriented-programming.html": {
+      "files": {
+        "object-oriented-programming.html": {
+          "gzip": 7105,
+          "raw": 17655
+        }
+      },
+      "total": {
+        "gzip": 8171,
+        "raw": 20304
+      }
+    },
+    "ocean-currents.html": {
+      "files": {
+        "ocean-currents.html": {
+          "gzip": 7233,
+          "raw": 18092
+        }
+      },
+      "total": {
+        "gzip": 8318,
+        "raw": 20806
+      }
+    },
+    "oceans.html": {
+      "files": {
+        "oceans.html": {
+          "gzip": 7020,
+          "raw": 16354
+        }
+      },
+      "total": {
+        "gzip": 8073,
+        "raw": 18808
+      }
+    },
+    "octopus.html": {
+      "files": {
+        "octopus.html": {
+          "gzip": 7706,
+          "raw": 18596
+        }
+      },
+      "total": {
+        "gzip": 8862,
+        "raw": 21386
+      }
+    },
+    "olympics.html": {
+      "files": {
+        "olympics.html": {
+          "gzip": 6310,
+          "raw": 14787
+        }
+      },
+      "total": {
+        "gzip": 7257,
+        "raw": 17006
+      }
+    },
+    "open-source.html": {
+      "files": {
+        "open-source.html": {
+          "gzip": 7856,
+          "raw": 18903
+        }
+      },
+      "total": {
+        "gzip": 9035,
+        "raw": 21739
+      }
+    },
+    "operating-systems.html": {
+      "files": {
+        "operating-systems.html": {
+          "gzip": 7505,
+          "raw": 18126
+        }
+      },
+      "total": {
+        "gzip": 8631,
+        "raw": 20845
+      }
+    },
+    "opium-wars.html": {
+      "files": {
+        "opium-wars.html": {
+          "gzip": 7131,
+          "raw": 17054
+        }
+      },
+      "total": {
+        "gzip": 8201,
+        "raw": 19613
+      }
+    },
+    "optics.html": {
+      "files": {
+        "optics.html": {
+          "gzip": 7004,
+          "raw": 16704
+        }
+      },
+      "total": {
+        "gzip": 8055,
+        "raw": 19210
+      }
+    },
+    "orangutan.html": {
+      "files": {
+        "orangutan.html": {
+          "gzip": 7443,
+          "raw": 17773
+        }
+      },
+      "total": {
+        "gzip": 8560,
+        "raw": 20439
+      }
+    },
+    "origami.html": {
+      "files": {
+        "origami.html": {
+          "gzip": 6728,
+          "raw": 16238
+        }
+      },
+      "total": {
+        "gzip": 7738,
+        "raw": 18674
+      }
+    },
+    "ottoman-empire.html": {
+      "files": {
+        "ottoman-empire.html": {
+          "gzip": 6340,
+          "raw": 14386
+        }
+      },
+      "total": {
+        "gzip": 7291,
+        "raw": 16544
+      }
+    },
+    "palm-oil-industry.html": {
+      "files": {
+        "palm-oil-industry.html": {
+          "gzip": 7895,
+          "raw": 19215
+        }
+      },
+      "total": {
+        "gzip": 9080,
+        "raw": 22098
+      }
+    },
+    "pancasila.html": {
+      "files": {
+        "pancasila.html": {
+          "gzip": 7462,
+          "raw": 18311
+        }
+      },
+      "total": {
+        "gzip": 8582,
+        "raw": 21058
+      }
+    },
+    "paper-from-scratch.html": {
+      "files": {
+        "paper-from-scratch.html": {
+          "gzip": 7577,
+          "raw": 18206
+        }
+      },
+      "total": {
+        "gzip": 8714,
+        "raw": 20937
+      }
+    },
+    "paper.html": {
+      "files": {
+        "paper.html": {
+          "gzip": 7473,
+          "raw": 17776
+        }
+      },
+      "total": {
+        "gzip": 8594,
+        "raw": 20443
+      }
+    },
+    "particle-accelerators.html": {
+      "files": {
+        "particle-accelerators.html": {
+          "gzip": 7911,
+          "raw": 20103
+        }
+      },
+      "total": {
+        "gzip": 9098,
+        "raw": 23119
+      }
+    },
+    "password-hashing.html": {
+      "files": {
+        "password-hashing.html": {
+          "gzip": 7738,
+          "raw": 19499
+        }
+      },
+      "total": {
+        "gzip": 8899,
+        "raw": 22424
+      }
+    },
+    "peatlands.html": {
+      "files": {
+        "peatlands.html": {
+          "gzip": 5428,
+          "raw": 12649
+        }
+      },
+      "total": {
+        "gzip": 6243,
+        "raw": 14547
+      }
+    },
+    "pencak-silat.html": {
+      "files": {
+        "pencak-silat.html": {
+          "gzip": 6753,
+          "raw": 16257
+        }
+      },
+      "total": {
+        "gzip": 7766,
+        "raw": 18696
+      }
+    },
+    "penicillin-reboot.html": {
+      "files": {
+        "penicillin-reboot.html": {
+          "gzip": 6642,
+          "raw": 15901
+        }
+      },
+      "total": {
+        "gzip": 7639,
+        "raw": 18287
+      }
+    },
+    "periodic-table.html": {
+      "files": {
+        "periodic-table.html": {
+          "gzip": 8683,
+          "raw": 22008
+        }
+      },
+      "total": {
+        "gzip": 9986,
+        "raw": 25310
+      }
+    },
+    "photography.html": {
+      "files": {
+        "photography.html": {
+          "gzip": 7378,
+          "raw": 17268
+        }
+      },
+      "total": {
+        "gzip": 8485,
+        "raw": 19859
+      }
+    },
+    "photosynthesis.html": {
+      "files": {
+        "photosynthesis.html": {
+          "gzip": 7639,
+          "raw": 18399
+        }
+      },
+      "total": {
+        "gzip": 8785,
+        "raw": 21159
+      }
+    },
+    "pi.html": {
+      "files": {
+        "pi.html": {
+          "gzip": 6239,
+          "raw": 14700
+        }
+      },
+      "total": {
+        "gzip": 7175,
+        "raw": 16905
+      }
+    },
+    "piano-history.html": {
+      "files": {
+        "piano-history.html": {
+          "gzip": 6794,
+          "raw": 16761
+        }
+      },
+      "total": {
+        "gzip": 7814,
+        "raw": 19276
+      }
+    },
+    "plate-tectonics.html": {
+      "files": {
+        "plate-tectonics.html": {
+          "gzip": 7649,
+          "raw": 19361
+        }
+      },
+      "total": {
+        "gzip": 8797,
+        "raw": 22266
+      }
+    },
+    "pollinators.html": {
+      "files": {
+        "pollinators.html": {
+          "gzip": 7014,
+          "raw": 16495
+        }
+      },
+      "total": {
+        "gzip": 8067,
+        "raw": 18970
+      }
+    },
+    "polynesian-navigation.html": {
+      "files": {
+        "polynesian-navigation.html": {
+          "gzip": 6343,
+          "raw": 15451
+        }
+      },
+      "total": {
+        "gzip": 7295,
+        "raw": 17769
+      }
+    },
+    "pottery-and-kilns.html": {
+      "files": {
+        "pottery-and-kilns.html": {
+          "gzip": 7948,
+          "raw": 19423
+        }
+      },
+      "total": {
+        "gzip": 9141,
+        "raw": 22337
+      }
+    },
+    "power-electronics.html": {
+      "files": {
+        "power-electronics.html": {
+          "gzip": 7498,
+          "raw": 19204
+        }
+      },
+      "total": {
+        "gzip": 8623,
+        "raw": 22085
+      }
+    },
+    "prambanan.html": {
+      "files": {
+        "prambanan.html": {
+          "gzip": 7389,
+          "raw": 18041
+        }
+      },
+      "total": {
+        "gzip": 8498,
+        "raw": 20748
+      }
+    },
+    "pramoedya-ananta-toer.html": {
+      "files": {
+        "pramoedya-ananta-toer.html": {
+          "gzip": 8154,
+          "raw": 20208
+        }
+      },
+      "total": {
+        "gzip": 9378,
+        "raw": 23240
+      }
+    },
+    "prime-numbers.html": {
+      "files": {
+        "prime-numbers.html": {
+          "gzip": 7074,
+          "raw": 17091
+        }
+      },
+      "total": {
+        "gzip": 8136,
+        "raw": 19655
+      }
+    },
+    "printed-circuit-boards.html": {
+      "files": {
+        "printed-circuit-boards.html": {
+          "gzip": 7527,
+          "raw": 18139
+        }
+      },
+      "total": {
+        "gzip": 8657,
+        "raw": 20860
+      }
+    },
+    "printing-press.html": {
+      "files": {
+        "printing-press.html": {
+          "gzip": 6958,
+          "raw": 17099
+        }
+      },
+      "total": {
+        "gzip": 8002,
+        "raw": 19664
+      }
+    },
+    "probability.html": {
+      "files": {
+        "probability.html": {
+          "gzip": 6625,
+          "raw": 15818
+        }
+      },
+      "total": {
+        "gzip": 7619,
+        "raw": 18191
+      }
+    },
+    "programming-languages.html": {
+      "files": {
+        "programming-languages.html": {
+          "gzip": 6678,
+          "raw": 16303
+        }
+      },
+      "total": {
+        "gzip": 7680,
+        "raw": 18749
+      }
+    },
+    "protein-synthesis.html": {
+      "files": {
+        "protein-synthesis.html": {
+          "gzip": 7973,
+          "raw": 19777
+        }
+      },
+      "total": {
+        "gzip": 9169,
+        "raw": 22744
+      }
+    },
+    "python-language.html": {
+      "files": {
+        "python-language.html": {
+          "gzip": 7673,
+          "raw": 19120
+        }
+      },
+      "total": {
+        "gzip": 8824,
+        "raw": 21988
+      }
+    },
+    "quantum-computing.html": {
+      "files": {
+        "quantum-computing.html": {
+          "gzip": 7228,
+          "raw": 17545
+        }
+      },
+      "total": {
+        "gzip": 8313,
+        "raw": 20177
+      }
+    },
+    "quantum-physics.html": {
+      "files": {
+        "quantum-physics.html": {
+          "gzip": 7634,
+          "raw": 18970
+        }
+      },
+      "total": {
+        "gzip": 8780,
+        "raw": 21816
+      }
+    },
+    "quinine.html": {
+      "files": {
+        "quinine.html": {
+          "gzip": 6578,
+          "raw": 15885
+        }
+      },
+      "total": {
+        "gzip": 7565,
+        "raw": 18268
+      }
+    },
+    "radiation.html": {
+      "files": {
+        "radiation.html": {
+          "gzip": 6922,
+          "raw": 16872
+        }
+      },
+      "total": {
+        "gzip": 7961,
+        "raw": 19403
+      }
+    },
+    "radio-reboot.html": {
+      "files": {
+        "radio-reboot.html": {
+          "gzip": 7458,
+          "raw": 18179
+        }
+      },
+      "total": {
+        "gzip": 8577,
+        "raw": 20906
+      }
+    },
+    "rafflesia.html": {
+      "files": {
+        "rafflesia.html": {
+          "gzip": 8821,
+          "raw": 22465
+        }
+      },
+      "total": {
+        "gzip": 10145,
+        "raw": 25835
+      }
+    },
+    "rainforests.html": {
+      "files": {
+        "rainforests.html": {
+          "gzip": 7269,
+          "raw": 17696
+        }
+      },
+      "total": {
+        "gzip": 8360,
+        "raw": 20351
+      }
+    },
+    "raja-ampat.html": {
+      "files": {
+        "raja-ampat.html": {
+          "gzip": 7365,
+          "raw": 17725
+        }
+      },
+      "total": {
+        "gzip": 8470,
+        "raw": 20384
+      }
+    },
+    "recommendation-systems.html": {
+      "files": {
+        "recommendation-systems.html": {
+          "gzip": 7911,
+          "raw": 19655
+        }
+      },
+      "total": {
+        "gzip": 9098,
+        "raw": 22604
+      }
+    },
+    "reforestation.html": {
+      "files": {
+        "reforestation.html": {
+          "gzip": 7459,
+          "raw": 18257
+        }
+      },
+      "total": {
+        "gzip": 8578,
+        "raw": 20996
+      }
+    },
+    "refrigeration.html": {
+      "files": {
+        "refrigeration.html": {
+          "gzip": 7172,
+          "raw": 17257
+        }
+      },
+      "total": {
+        "gzip": 8248,
+        "raw": 19846
+      }
+    },
+    "reggae.html": {
+      "files": {
+        "reggae.html": {
+          "gzip": 7832,
+          "raw": 19615
+        }
+      },
+      "total": {
+        "gzip": 9007,
+        "raw": 22558
+      }
+    },
+    "reinforcement-learning.html": {
+      "files": {
+        "reinforcement-learning.html": {
+          "gzip": 6410,
+          "raw": 14994
+        }
+      },
+      "total": {
+        "gzip": 7372,
+        "raw": 17244
+      }
+    },
+    "relativity.html": {
+      "files": {
+        "relativity.html": {
+          "gzip": 6788,
+          "raw": 16420
+        }
+      },
+      "total": {
+        "gzip": 7807,
+        "raw": 18883
+      }
+    },
+    "renaissance.html": {
+      "files": {
+        "renaissance.html": {
+          "gzip": 7887,
+          "raw": 18694
+        }
+      },
+      "total": {
+        "gzip": 9071,
+        "raw": 21499
+      }
+    },
+    "rendang.html": {
+      "files": {
+        "rendang.html": {
+          "gzip": 6468,
+          "raw": 15492
+        }
+      },
+      "total": {
+        "gzip": 7439,
+        "raw": 17816
+      }
+    },
+    "rest-apis.html": {
+      "files": {
+        "rest-apis.html": {
+          "gzip": 6863,
+          "raw": 17581
+        }
+      },
+      "total": {
+        "gzip": 7893,
+        "raw": 20219
+      }
+    },
+    "rice-cultivation.html": {
+      "files": {
+        "rice-cultivation.html": {
+          "gzip": 6825,
+          "raw": 15946
+        }
+      },
+      "total": {
+        "gzip": 7849,
+        "raw": 18338
+      }
+    },
+    "ring-of-fire.html": {
+      "files": {
+        "ring-of-fire.html": {
+          "gzip": 7002,
+          "raw": 17282
+        }
+      },
+      "total": {
+        "gzip": 8053,
+        "raw": 19875
+      }
+    },
+    "rivers.html": {
+      "files": {
+        "rivers.html": {
+          "gzip": 7866,
+          "raw": 18875
+        }
+      },
+      "total": {
+        "gzip": 9046,
+        "raw": 21707
+      }
+    },
+    "robot-locomotion.html": {
+      "files": {
+        "robot-locomotion.html": {
+          "gzip": 7657,
+          "raw": 18956
+        }
+      },
+      "total": {
+        "gzip": 8806,
+        "raw": 21800
+      }
+    },
+    "robotics.html": {
+      "files": {
+        "robotics.html": {
+          "gzip": 8206,
+          "raw": 19381
+        }
+      },
+      "total": {
+        "gzip": 9437,
+        "raw": 22289
+      }
+    },
+    "rock-climbing.html": {
+      "files": {
+        "rock-climbing.html": {
+          "gzip": 6317,
+          "raw": 14657
+        }
+      },
+      "total": {
+        "gzip": 7265,
+        "raw": 16856
+      }
+    },
+    "rock-history.html": {
+      "files": {
+        "rock-history.html": {
+          "gzip": 7652,
+          "raw": 18004
+        }
+      },
+      "total": {
+        "gzip": 8800,
+        "raw": 20705
+      }
+    },
+    "rockets.html": {
+      "files": {
+        "rockets.html": {
+          "gzip": 7653,
+          "raw": 18438
+        }
+      },
+      "total": {
+        "gzip": 8801,
+        "raw": 21204
+      }
+    },
+    "roman-empire.html": {
+      "files": {
+        "roman-empire.html": {
+          "gzip": 7219,
+          "raw": 16968
+        }
+      },
+      "total": {
+        "gzip": 8302,
+        "raw": 19514
+      }
+    },
+    "rubber.html": {
+      "files": {
+        "rubber.html": {
+          "gzip": 6094,
+          "raw": 14263
+        }
+      },
+      "total": {
+        "gzip": 7009,
+        "raw": 16403
+      }
+    },
+    "rust-language.html": {
+      "files": {
+        "rust-language.html": {
+          "gzip": 6838,
+          "raw": 16994
+        }
+      },
+      "total": {
+        "gzip": 7864,
+        "raw": 19544
+      }
+    },
+    "sahara.html": {
+      "files": {
+        "sahara.html": {
+          "gzip": 8048,
+          "raw": 19305
+        }
+      },
+      "total": {
+        "gzip": 9256,
+        "raw": 22201
+      }
+    },
+    "sailing.html": {
+      "files": {
+        "sailing.html": {
+          "gzip": 7530,
+          "raw": 17752
+        }
+      },
+      "total": {
+        "gzip": 8660,
+        "raw": 20415
+      }
+    },
+    "sanitation-reboot.html": {
+      "files": {
+        "sanitation-reboot.html": {
+          "gzip": 8546,
+          "raw": 20645
+        }
+      },
+      "total": {
+        "gzip": 9828,
+        "raw": 23742
+      }
+    },
+    "sate.html": {
+      "files": {
+        "sate.html": {
+          "gzip": 7691,
+          "raw": 19185
+        }
+      },
+      "total": {
+        "gzip": 8845,
+        "raw": 22063
+      }
+    },
+    "satellite-communications.html": {
+      "files": {
+        "satellite-communications.html": {
+          "gzip": 7706,
+          "raw": 19893
+        }
+      },
+      "total": {
+        "gzip": 8862,
+        "raw": 22877
+      }
+    },
+    "savannas.html": {
+      "files": {
+        "savannas.html": {
+          "gzip": 5838,
+          "raw": 13555
+        }
+      },
+      "total": {
+        "gzip": 6714,
+        "raw": 15589
+      }
+    },
+    "scuba-diving.html": {
+      "files": {
+        "scuba-diving.html": {
+          "gzip": 6535,
+          "raw": 15346
+        }
+      },
+      "total": {
+        "gzip": 7516,
+        "raw": 17648
+      }
+    },
+    "search-engine-internals.html": {
+      "files": {
+        "search-engine-internals.html": {
+          "gzip": 7708,
+          "raw": 18694
+        }
+      },
+      "total": {
+        "gzip": 8865,
+        "raw": 21499
+      }
+    },
+    "seed-saving.html": {
+      "files": {
+        "seed-saving.html": {
+          "gzip": 7763,
+          "raw": 18542
+        }
+      },
+      "total": {
+        "gzip": 8928,
+        "raw": 21324
+      }
+    },
+    "semiconductors.html": {
+      "files": {
+        "semiconductors.html": {
+          "gzip": 6469,
+          "raw": 15517
+        }
+      },
+      "total": {
+        "gzip": 7440,
+        "raw": 17845
+      }
+    },
+    "senses.html": {
+      "files": {
+        "senses.html": {
+          "gzip": 8007,
+          "raw": 19168
+        }
+      },
+      "total": {
+        "gzip": 9209,
+        "raw": 22044
+      }
+    },
+    "sensors.html": {
+      "files": {
+        "sensors.html": {
+          "gzip": 7223,
+          "raw": 17719
+        }
+      },
+      "total": {
+        "gzip": 8307,
+        "raw": 20377
+      }
+    },
+    "sepak-takraw.html": {
+      "files": {
+        "sepak-takraw.html": {
+          "gzip": 7203,
+          "raw": 17479
+        }
+      },
+      "total": {
+        "gzip": 8284,
+        "raw": 20101
+      }
+    },
+    "set-theory.html": {
+      "files": {
+        "set-theory.html": {
+          "gzip": 6605,
+          "raw": 17390
+        }
+      },
+      "total": {
+        "gzip": 7596,
+        "raw": 19999
+      }
+    },
+    "signal-processing.html": {
+      "files": {
+        "signal-processing.html": {
+          "gzip": 6830,
+          "raw": 16957
+        }
+      },
+      "total": {
+        "gzip": 7855,
+        "raw": 19501
+      }
+    },
+    "silk-road.html": {
+      "files": {
+        "silk-road.html": {
+          "gzip": 8127,
+          "raw": 19163
+        }
+      },
+      "total": {
+        "gzip": 9347,
+        "raw": 22038
+      }
+    },
+    "sleep.html": {
+      "files": {
+        "sleep.html": {
+          "gzip": 8841,
+          "raw": 21381
+        }
+      },
+      "total": {
+        "gzip": 10168,
+        "raw": 24589
+      }
+    },
+    "smart-contracts.html": {
+      "files": {
+        "smart-contracts.html": {
+          "gzip": 7452,
+          "raw": 18504
+        }
+      },
+      "total": {
+        "gzip": 8570,
+        "raw": 21280
+      }
+    },
+    "smartphones.html": {
+      "files": {
+        "smartphones.html": {
+          "gzip": 7033,
+          "raw": 15957
+        }
+      },
+      "total": {
+        "gzip": 8088,
+        "raw": 18351
+      }
+    },
+    "soap-and-hygiene.html": {
+      "files": {
+        "soap-and-hygiene.html": {
+          "gzip": 9215,
+          "raw": 22119
+        }
+      },
+      "total": {
+        "gzip": 10598,
+        "raw": 25437
+      }
+    },
+    "software-testing.html": {
+      "files": {
+        "software-testing.html": {
+          "gzip": 7913,
+          "raw": 19710
+        }
+      },
+      "total": {
+        "gzip": 9100,
+        "raw": 22667
+      }
+    },
+    "soil-science.html": {
+      "files": {
+        "soil-science.html": {
+          "gzip": 7887,
+          "raw": 19115
+        }
+      },
+      "total": {
+        "gzip": 9071,
+        "raw": 21983
+      }
+    },
+    "solar-power.html": {
+      "files": {
+        "solar-power.html": {
+          "gzip": 7627,
+          "raw": 18664
+        }
+      },
+      "total": {
+        "gzip": 8772,
+        "raw": 21464
+      }
+    },
+    "solar-system.html": {
+      "files": {
+        "solar-system.html": {
+          "gzip": 6719,
+          "raw": 16705
+        }
+      },
+      "total": {
+        "gzip": 7727,
+        "raw": 19211
+      }
+    },
+    "soto.html": {
+      "files": {
+        "soto.html": {
+          "gzip": 6859,
+          "raw": 16444
+        }
+      },
+      "total": {
+        "gzip": 7888,
+        "raw": 18911
+      }
+    },
+    "sound.html": {
+      "files": {
+        "sound.html": {
+          "gzip": 7433,
+          "raw": 17251
+        }
+      },
+      "total": {
+        "gzip": 8548,
+        "raw": 19839
+      }
+    },
+    "southeast-asia.html": {
+      "files": {
+        "southeast-asia.html": {
+          "gzip": 7418,
+          "raw": 17715
+        }
+      },
+      "total": {
+        "gzip": 8531,
+        "raw": 20373
+      }
+    },
+    "space-stations.html": {
+      "files": {
+        "space-stations.html": {
+          "gzip": 8184,
+          "raw": 20355
+        }
+      },
+      "total": {
+        "gzip": 9412,
+        "raw": 23409
+      }
+    },
+    "speech-recognition.html": {
+      "files": {
+        "speech-recognition.html": {
+          "gzip": 7828,
+          "raw": 19147
+        }
+      },
+      "total": {
+        "gzip": 9003,
+        "raw": 22020
+      }
+    },
+    "spice-trade.html": {
+      "files": {
+        "spice-trade.html": {
+          "gzip": 8003,
+          "raw": 18774
+        }
+      },
+      "total": {
+        "gzip": 9204,
+        "raw": 21591
+      }
+    },
+    "spices.html": {
+      "files": {
+        "spices.html": {
+          "gzip": 7226,
+          "raw": 16733
+        }
+      },
+      "total": {
+        "gzip": 8310,
+        "raw": 19243
+      }
+    },
+    "spinning-and-weaving.html": {
+      "files": {
+        "spinning-and-weaving.html": {
+          "gzip": 7312,
+          "raw": 17483
+        }
+      },
+      "total": {
+        "gzip": 8409,
+        "raw": 20106
+      }
+    },
+    "srivijaya.html": {
+      "files": {
+        "srivijaya.html": {
+          "gzip": 6440,
+          "raw": 15724
+        }
+      },
+      "total": {
+        "gzip": 7406,
+        "raw": 18083
+      }
+    },
+    "statistics.html": {
+      "files": {
+        "statistics.html": {
+          "gzip": 6771,
+          "raw": 16555
+        }
+      },
+      "total": {
+        "gzip": 7787,
+        "raw": 19039
+      }
+    },
+    "steam-power.html": {
+      "files": {
+        "steam-power.html": {
+          "gzip": 6641,
+          "raw": 16288
+        }
+      },
+      "total": {
+        "gzip": 7638,
+        "raw": 18732
+      }
+    },
+    "steel-from-bloomery.html": {
+      "files": {
+        "steel-from-bloomery.html": {
+          "gzip": 7878,
+          "raw": 19989
+        }
+      },
+      "total": {
+        "gzip": 9060,
+        "raw": 22988
+      }
+    },
+    "stem-cells.html": {
+      "files": {
+        "stem-cells.html": {
+          "gzip": 7881,
+          "raw": 19740
+        }
+      },
+      "total": {
+        "gzip": 9064,
+        "raw": 22701
+      }
+    },
+    "street-food.html": {
+      "files": {
+        "street-food.html": {
+          "gzip": 7063,
+          "raw": 17019
+        }
+      },
+      "total": {
+        "gzip": 8123,
+        "raw": 19572
+      }
+    },
+    "sumatra.html": {
+      "files": {
+        "sumatra.html": {
+          "gzip": 7395,
+          "raw": 17881
+        }
+      },
+      "total": {
+        "gzip": 8505,
+        "raw": 20564
+      }
+    },
+    "sun.html": {
+      "files": {
+        "sun.html": {
+          "gzip": 6786,
+          "raw": 16452
+        }
+      },
+      "total": {
+        "gzip": 7804,
+        "raw": 18920
+      }
+    },
+    "superconductors.html": {
+      "files": {
+        "superconductors.html": {
+          "gzip": 6758,
+          "raw": 16505
+        }
+      },
+      "total": {
+        "gzip": 7772,
+        "raw": 18981
+      }
+    },
+    "surabaya.html": {
+      "files": {
+        "surabaya.html": {
+          "gzip": 6302,
+          "raw": 15070
+        }
+      },
+      "total": {
+        "gzip": 7248,
+        "raw": 17331
+      }
+    },
+    "surfing.html": {
+      "files": {
+        "surfing.html": {
+          "gzip": 8411,
+          "raw": 19775
+        }
+      },
+      "total": {
+        "gzip": 9673,
+        "raw": 22742
+      }
+    },
+    "sushi.html": {
+      "files": {
+        "sushi.html": {
+          "gzip": 8157,
+          "raw": 19649
+        }
+      },
+      "total": {
+        "gzip": 9381,
+        "raw": 22597
+      }
+    },
+    "tanah-toraja.html": {
+      "files": {
+        "tanah-toraja.html": {
+          "gzip": 7102,
+          "raw": 17420
+        }
+      },
+      "total": {
+        "gzip": 8168,
+        "raw": 20033
+      }
+    },
+    "tcp-ip.html": {
+      "files": {
+        "tcp-ip.html": {
+          "gzip": 7757,
+          "raw": 18960
+        }
+      },
+      "total": {
+        "gzip": 8921,
+        "raw": 21804
+      }
+    },
+    "tea.html": {
+      "files": {
+        "tea.html": {
+          "gzip": 8070,
+          "raw": 19078
+        }
+      },
+      "total": {
+        "gzip": 9281,
+        "raw": 21940
+      }
+    },
+    "telescopes.html": {
+      "files": {
+        "telescopes.html": {
+          "gzip": 6546,
+          "raw": 15649
+        }
+      },
+      "total": {
+        "gzip": 7528,
+        "raw": 17997
+      }
+    },
+    "tempeh.html": {
+      "files": {
+        "tempeh.html": {
+          "gzip": 7389,
+          "raw": 17462
+        }
+      },
+      "total": {
+        "gzip": 8498,
+        "raw": 20082
+      }
+    },
+    "tenun-ikat.html": {
+      "files": {
+        "tenun-ikat.html": {
+          "gzip": 7803,
+          "raw": 19227
+        }
+      },
+      "total": {
+        "gzip": 8974,
+        "raw": 22112
+      }
+    },
+    "the-world-wide-web.html": {
+      "files": {
+        "the-world-wide-web.html": {
+          "gzip": 8421,
+          "raw": 20281
+        }
+      },
+      "total": {
+        "gzip": 9685,
+        "raw": 23324
+      }
+    },
+    "theater-history.html": {
+      "files": {
+        "theater-history.html": {
+          "gzip": 7280,
+          "raw": 16926
+        }
+      },
+      "total": {
+        "gzip": 8372,
+        "raw": 19465
+      }
+    },
+    "thermodynamics.html": {
+      "files": {
+        "thermodynamics.html": {
+          "gzip": 7010,
+          "raw": 17689
+        }
+      },
+      "total": {
+        "gzip": 8062,
+        "raw": 20343
+      }
+    },
+    "tigers.html": {
+      "files": {
+        "tigers.html": {
+          "gzip": 7367,
+          "raw": 17148
+        }
+      },
+      "total": {
+        "gzip": 8473,
+        "raw": 19721
+      }
+    },
+    "timekeeping-reboot.html": {
+      "files": {
+        "timekeeping-reboot.html": {
+          "gzip": 7626,
+          "raw": 18247
+        }
+      },
+      "total": {
+        "gzip": 8770,
+        "raw": 20985
+      }
+    },
+    "tls-https.html": {
+      "files": {
+        "tls-https.html": {
+          "gzip": 7037,
+          "raw": 17436
+        }
+      },
+      "total": {
+        "gzip": 8093,
+        "raw": 20052
+      }
+    },
+    "topology.html": {
+      "files": {
+        "topology.html": {
+          "gzip": 6651,
+          "raw": 16465
+        }
+      },
+      "total": {
+        "gzip": 7649,
+        "raw": 18935
+      }
+    },
+    "tornadoes.html": {
+      "files": {
+        "tornadoes.html": {
+          "gzip": 6803,
+          "raw": 16332
+        }
+      },
+      "total": {
+        "gzip": 7824,
+        "raw": 18782
+      }
+    },
+    "trade.html": {
+      "files": {
+        "trade.html": {
+          "gzip": 7412,
+          "raw": 17543
+        }
+      },
+      "total": {
+        "gzip": 8524,
+        "raw": 20175
+      }
+    },
+    "traffic.html": {
+      "files": {
+        "traffic.html": {
+          "gzip": 7076,
+          "raw": 17459
+        }
+      },
+      "total": {
+        "gzip": 8138,
+        "raw": 20078
+      }
+    },
+    "transformers-architecture.html": {
+      "files": {
+        "transformers-architecture.html": {
+          "gzip": 6790,
+          "raw": 16932
+        }
+      },
+      "total": {
+        "gzip": 7809,
+        "raw": 19472
+      }
+    },
+    "transistors.html": {
+      "files": {
+        "transistors.html": {
+          "gzip": 7467,
+          "raw": 18530
+        }
+      },
+      "total": {
+        "gzip": 8588,
+        "raw": 21310
+      }
+    },
+    "tundra.html": {
+      "files": {
+        "tundra.html": {
+          "gzip": 6663,
+          "raw": 15707
+        }
+      },
+      "total": {
+        "gzip": 7663,
+        "raw": 18064
+      }
+    },
+    "typhoons-cyclones.html": {
+      "files": {
+        "typhoons-cyclones.html": {
+          "gzip": 6665,
+          "raw": 15926
+        }
+      },
+      "total": {
+        "gzip": 7665,
+        "raw": 18315
+      }
+    },
+    "ukiyo-e.html": {
+      "files": {
+        "ukiyo-e.html": {
+          "gzip": 6491,
+          "raw": 15223
+        }
+      },
+      "total": {
+        "gzip": 7465,
+        "raw": 17507
+      }
+    },
+    "united-nations.html": {
+      "files": {
+        "united-nations.html": {
+          "gzip": 7840,
+          "raw": 19641
+        }
+      },
+      "total": {
+        "gzip": 9016,
+        "raw": 22588
+      }
+    },
+    "vaccines.html": {
+      "files": {
+        "vaccines.html": {
+          "gzip": 7315,
+          "raw": 17386
+        }
+      },
+      "total": {
+        "gzip": 8413,
+        "raw": 19994
+      }
+    },
+    "vanilla.html": {
+      "files": {
+        "vanilla.html": {
+          "gzip": 6635,
+          "raw": 15695
+        }
+      },
+      "total": {
+        "gzip": 7631,
+        "raw": 18050
+      }
+    },
+    "vernacular-architecture.html": {
+      "files": {
+        "vernacular-architecture.html": {
+          "gzip": 7208,
+          "raw": 18447
+        }
+      },
+      "total": {
+        "gzip": 8290,
+        "raw": 21215
+      }
+    },
+    "version-control.html": {
+      "files": {
+        "version-control.html": {
+          "gzip": 7471,
+          "raw": 17889
+        }
+      },
+      "total": {
+        "gzip": 8592,
+        "raw": 20573
+      }
+    },
+    "violin.html": {
+      "files": {
+        "violin.html": {
+          "gzip": 6614,
+          "raw": 15942
+        }
+      },
+      "total": {
+        "gzip": 7607,
+        "raw": 18334
+      }
+    },
+    "virtual-machines.html": {
+      "files": {
+        "virtual-machines.html": {
+          "gzip": 6531,
+          "raw": 16169
+        }
+      },
+      "total": {
+        "gzip": 7511,
+        "raw": 18595
+      }
+    },
+    "viruses.html": {
+      "files": {
+        "viruses.html": {
+          "gzip": 7141,
+          "raw": 17037
+        }
+      },
+      "total": {
+        "gzip": 8213,
+        "raw": 19593
+      }
+    },
+    "volcano.html": {
+      "files": {
+        "volcano.html": {
+          "gzip": 6492,
+          "raw": 15198
+        }
+      },
+      "total": {
+        "gzip": 7466,
+        "raw": 17478
+      }
+    },
+    "volleyball.html": {
+      "files": {
+        "volleyball.html": {
+          "gzip": 7684,
+          "raw": 19598
+        }
+      },
+      "total": {
+        "gzip": 8837,
+        "raw": 22538
+      }
+    },
+    "water-cycle.html": {
+      "files": {
+        "water-cycle.html": {
+          "gzip": 6660,
+          "raw": 16556
+        }
+      },
+      "total": {
+        "gzip": 7659,
+        "raw": 19040
+      }
+    },
+    "wayang.html": {
+      "files": {
+        "wayang.html": {
+          "gzip": 7835,
+          "raw": 19140
+        }
+      },
+      "total": {
+        "gzip": 9011,
+        "raw": 22011
+      }
+    },
+    "weather.html": {
+      "files": {
+        "weather.html": {
+          "gzip": 7145,
+          "raw": 16652
+        }
+      },
+      "total": {
+        "gzip": 8217,
+        "raw": 19150
+      }
+    },
+    "web-assembly.html": {
+      "files": {
+        "web-assembly.html": {
+          "gzip": 5973,
+          "raw": 14877
+        }
+      },
+      "total": {
+        "gzip": 6869,
+        "raw": 17109
+      }
+    },
+    "wetlands.html": {
+      "files": {
+        "wetlands.html": {
+          "gzip": 6122,
+          "raw": 14594
+        }
+      },
+      "total": {
+        "gzip": 7041,
+        "raw": 16784
+      }
+    },
+    "whales.html": {
+      "files": {
+        "whales.html": {
+          "gzip": 6920,
+          "raw": 16089
+        }
+      },
+      "total": {
+        "gzip": 7958,
+        "raw": 18503
+      }
+    },
+    "whoosh-high-speed-rail.html": {
+      "files": {
+        "whoosh-high-speed-rail.html": {
+          "gzip": 7844,
+          "raw": 18961
+        }
+      },
+      "total": {
+        "gzip": 9021,
+        "raw": 21806
+      }
+    },
+    "wifi-history.html": {
+      "files": {
+        "wifi-history.html": {
+          "gzip": 6985,
+          "raw": 17070
+        }
+      },
+      "total": {
+        "gzip": 8033,
+        "raw": 19631
+      }
+    },
+    "wind-and-water-power.html": {
+      "files": {
+        "wind-and-water-power.html": {
+          "gzip": 7739,
+          "raw": 19310
+        }
+      },
+      "total": {
+        "gzip": 8900,
+        "raw": 22207
+      }
+    },
+    "world-war-i.html": {
+      "files": {
+        "world-war-i.html": {
+          "gzip": 7704,
+          "raw": 18254
+        }
+      },
+      "total": {
+        "gzip": 8860,
+        "raw": 20993
+      }
+    },
+    "world-war-ii.html": {
+      "files": {
+        "world-war-ii.html": {
+          "gzip": 7306,
+          "raw": 17241
+        }
+      },
+      "total": {
+        "gzip": 8402,
+        "raw": 19828
+      }
+    },
+    "writing-systems.html": {
+      "files": {
+        "writing-systems.html": {
+          "gzip": 8486,
+          "raw": 21274
+        }
+      },
+      "total": {
+        "gzip": 9759,
+        "raw": 24466
+      }
+    },
+    "yoga.html": {
+      "files": {
+        "yoga.html": {
+          "gzip": 6832,
+          "raw": 15931
+        }
+      },
+      "total": {
+        "gzip": 7857,
+        "raw": 18321
+      }
+    },
+    "yogyakarta.html": {
+      "files": {
+        "yogyakarta.html": {
+          "gzip": 8045,
+          "raw": 20040
+        }
+      },
+      "total": {
+        "gzip": 9252,
+        "raw": 23046
+      }
+    },
+    "zero-knowledge-proofs.html": {
+      "files": {
+        "zero-knowledge-proofs.html": {
+          "gzip": 6120,
+          "raw": 15546
+        }
+      },
+      "total": {
+        "gzip": 7038,
+        "raw": 17878
+      }
+    }
+  },
+  "warn_pct": 90
+}
