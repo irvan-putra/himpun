@@ -1,6 +1,14 @@
 {
   "groups": {
-    "python": ["types", "test"],
-    "page": ["titles", "size", "links"]
+    "python": [
+      "types",
+      "test"
+    ],
+    "page": [
+      "titles",
+      "size",
+      "links",
+      "a11y"
+    ]
   }
 }

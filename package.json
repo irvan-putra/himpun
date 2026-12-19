@@ -10,6 +10,10 @@
     "test": "coverage run --source=tools -m pytest -q && coverage report --fail-under=100",
     "check:page": "node tools/run_group.js page",
     "check:python": "node tools/run_group.js python",
-    "check": "node tools/run_group.js all"
+    "check": "node tools/run_group.js all",
+    "a11y": "node tools/a11y_check.js"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1"
   }
 }
