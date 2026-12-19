@@ -46,5 +46,7 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: 22
-      - name: Titles, size budget, links
+      - name: Install the check tools
+        run: npm ci
+      - name: Titles, size budget, links, accessibility
         run: npm run check:page
