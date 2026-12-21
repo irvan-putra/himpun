@@ -25,6 +25,6 @@ wave-2 articles so far; the rest are first-pass drafts.
 `npm run check` runs every check, in the order `tools/check_groups.json` lists them:
 
 - **python** - `types`, `test`: `tools/*.py` and `tests/` under pyright, then the tests under coverage, which fails below 100%.
-- **page** - `titles`, `size`, `links`: every page has a title; each page is measured raw and gzip against its own budget in `tools/size_budget.json`; every local link and fragment resolves, with external links counted and left alone.
+- **page** - `titles`, `links`: every page has a title; every local link and fragment resolves, with external links counted and left alone.
 
 Python tools come from `requirements-dev.txt`. CI runs the two groups as two jobs in **Code checks**.

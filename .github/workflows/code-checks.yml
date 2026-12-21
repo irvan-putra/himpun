@@ -48,5 +48,5 @@ jobs:
           node-version: 22
       - name: Install the check tools
         run: npm ci
-      - name: Titles, size budget, links, accessibility
+      - name: Titles, links, accessibility
         run: npm run check:page

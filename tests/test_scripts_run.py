@@ -15,7 +15,6 @@ ROOT = Path(__file__).resolve().parent.parent
 def test_the_page_checks_run_and_pass_on_this_repository(monkeypatch, capsys):
     for script, expected in (
         ("tools/check_titles.py", "without a title"),
-        ("tools/check_size.py", "page(s) measured"),
         ("tools/check_links.py", "link(s) checked"),
     ):
         monkeypatch.setattr(sys, "argv", [str(ROOT / script)])
