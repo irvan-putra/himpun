@@ -7,8 +7,6 @@ unverified.** It may be wrong, incomplete or out of date. Do not rely on it
 for anything important; check primary sources. Every page names the model
 that wrote it and, where possible, its sources.
 
-Live wiki: https://vanipy.com/himpun/
-
 ## Contents (November 26, 2026)
 
 418 articles across 16 categories: Animals (9), Arts (23), Computing (71),
